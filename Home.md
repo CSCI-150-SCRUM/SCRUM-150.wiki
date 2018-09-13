@@ -1,3 +1,7 @@
-Welcome to the SCRUM-150 wiki!
+<h1>SCRUM It Up</h1>
 
-test
+This is a project to simplify the SCRUM Management process.
+
+we will be creating a website with logins for each user, new boards and moveable cards.
+
+

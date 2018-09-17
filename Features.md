@@ -6,39 +6,52 @@
 <b>Permissions / User Groups</b><br/>
 <ul>
 <li>1.	The system shall have the ability for a user to create permissions for Users / Groups:</li>
-<li>a.	Administrator – Full Control</li>
-<li>i.	Ability to Create Users</li>
-<li>ii.	Ability to Modify Users (delete)</li>
-<li>iii.	Ability to Create Groups</li>
-<li>iv.	Ability to Modify Groups</li>
-<li>v.	Ability to Assign Permissions to Users / Groups</li>
-<li>vi.	Ability to Modify Permissions to Users / Groups</li>
-<li>vii.	Include “All User – Edit” Permissions</li>
-<li>b.	User – Edit</li>
-<li>i.	Ability to Create Projects, Stories, Tasks List</li>
-<li>ii.	Ability to Modify & Manage Projects, Stories, Tasks List</li>
-<li>1.	Delete Projects, Delete Stories, Delete Tasks from Tasks List. </li>
-<li>2.	Add and Remove Points from Projects, Stories, Task List</li>
-<li>c.	Guest – Read Only</li>
-<li>i.	Ability to View all Projects, Stories, Tasks List but no access to modify.</li>
-<li>2.	The system shall have the ability to Date & Time Stamp with User Name whenever any user modifications (create, delete, permissions, etc.) are made.</li>
-<li>a.	This is to include:</li>
-<li>i.	User Creation</li>
-<li>ii.	User Assignment to Groups</li>
-<li>iii.	Group Creation</li>
-<li>iv.	Group Modifications</li>
-<li>v.	Project Creation</li>
-<li>vi.	Project Modifications</li>
-<li>vii.	Story Creation</li>
-<li>viii.	Story Modification</li>
-<li>1.	Add new stories</li>
-<li>2.	Delete stories</li>
-<li>3.	Update points for Story</li>
-<li>ix.	Task List Creation</li>
-<li>x.	Task List Modification</li>
-<li>1.	Add new tasks</li>
-<li>2.	Delete tasks</li>
-<li>3.	Update points for Tasks</li>
+  <ul>
+  <li>a. Administrator – Full Control</li>
+    <ul>
+    <li>i. Ability to Create Users</li>
+    <li>ii.  Ability to Modify Users (delete)</li>
+    <li>iii. Ability to Create Groups</li>
+    <li>iv.  Ability to Modify Groups</li>
+    <li>v.  Ability to Assign Permissions to Users / Groups</li>
+    <li>vi.  Ability to Modify Permissions to Users / Groups</li>
+    <li>vii.  Include “All User – Edit” Permissions</li>
+    </ul>
+  <li>b.  User – Edit</li>
+    <ul>
+    <li>i.  Ability to Create Projects, Stories, Tasks List</li>
+    <li>ii.  Ability to Modify & Manage Projects, Stories, Tasks List</li>
+      <ul>
+      <li>1.  Delete Projects, Delete Stories, Delete Tasks from Tasks List. </li>
+      <li>2.  Add and Remove Points from Projects, Stories, Task List</li>
+      </ul>
+    <li>c.  Guest – Read Only</li>
+      <ul>
+      <li>i.  Ability to View all Projects, Stories, Tasks List but no access to modify.</li>
+      </ul>
+  <li>2.  The system shall have the ability to Date & Time Stamp with User Name whenever any user modifications (create, delete, permissions, etc.) are made.</li>
+    <ul>
+    <li>a.  This is to include:</li>
+      <ul>
+      <li>i.  User Creation</li>
+      <li>ii. User Assignment to Groups</li>
+      <li>iii.  Group Creation</li>
+      <li>iv.  Group Modifications</li>
+      <li>v.  Project Creation</li>
+      <li>vi.  Project Modifications</li>
+      <li>vii.  Story Creation</li>
+      <li>viii.  Story Modification</li>
+      </ul>
+  <li>1.  Add new stories</li>
+  <li>2.  Delete stories</li>
+  <li>3.  Update points for Story</li>
+    <ul>
+    <li>ix.  Task List Creation</li>
+    <li>x.  Task List Modification</li>
+    </ul>
+    <li>1.  Add new tasks</li>
+    <li>2.  Delete tasks</li>
+    <li>3.  Update points for Tasks</li>
 <li>xi.	Point Assignment</li>
 <li>xii.	Point Modification</li>
 <li>3.	The system shall have the ability for an Administrator to assign a user to a Project, Story, Task List.</li>
@@ -46,7 +59,8 @@
 <li>a.	Reset Passwords</li>
 <li>b.	Assign Passwords</li>
 <li>c.	Modify User Accounts</li>
-User Interface (refer to Image below for reference)</b><br/>
+</ul>
+<b>User Interface (refer to Image below for reference)</b><br/>
 <li>5.	The system shall have the ability for display a splash screen upon opening the application.</li>
 <li>6.	The system shall prompt the user to enter a user name and password.</li>
 <li>7.	The system shall validate the username and password for accuracy.</li>

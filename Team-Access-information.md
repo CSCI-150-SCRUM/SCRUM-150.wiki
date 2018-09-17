@@ -1,19 +1,19 @@
-AWS SCRUM Server Info
+<h>AWS SCRUM Server Info</h>
 
-OS 
+<b>OS</b> 
 - Ubuntu Linux 18.04.01 LTS
 
 
-Make Connection Key Private
+<b>Make Connection Key Private</b>
 - chmod 400 SCRUM Project SSH Key.pem
 
-SSH Command
+<b>SSH Command</b>
 - ssh -i "SCRUM Project SSH Key.pem" ubuntu@ec2-18-223-116-85.us-east-2.compute.amazonaws.com
 
 
-Server IP
-18.223.116.85
-http://18.223.116.85:80
+<b>Server IP</b>
+<a href="18.223.116.85">18.223.116.85</a>
+<a href="http://18.223.116.85:80"></a>
 
 
 

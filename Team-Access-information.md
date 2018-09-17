@@ -1,13 +1,13 @@
 <h>AWS SCRUM Server Info</h>
 
-<b>OS</b> 
+<b>OS</b><br/>
 - Ubuntu Linux 18.04.01 LTS
 
 
-<b>Make Connection Key Private</b>
+<b>Make Connection Key Private</b><br/>
 - chmod 400 SCRUM Project SSH Key.pem
 
-<b>SSH Command</b>
+<b>SSH Command</b><br/>
 - ssh -i "SCRUM Project SSH Key.pem" ubuntu@ec2-18-223-116-85.us-east-2.compute.amazonaws.com
 
 
@@ -18,17 +18,17 @@
 
 
 
-<b>MySQL</b>
-<b>Username:</b> Root
-<b>Password:</b> root
-<b>Database:</b> SCRUMDB
+<b>MySQL</b><br/>
+<b>Username:</b> Root<br/>
+<b>Password:</b> root<br/>
+<b>Database:</b> SCRUMDB<br/>
 
 
 
 
-<b>To Run MySQL</b>
+<b>To Run MySQL</b><br/>
 mysql -u root -p
 
 
-<b>Webfiles go here</b>
+<b>Webfiles go here</b><br/>
 /var/www/html/index.html

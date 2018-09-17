@@ -11,24 +11,24 @@
 - ssh -i "SCRUM Project SSH Key.pem" ubuntu@ec2-18-223-116-85.us-east-2.compute.amazonaws.com
 
 
-<b>Server IP</b></n>
+<b>Server IP</b>
 <a href="18.223.116.85">18.223.116.85</a>
-<a href="http://18.223.116.85:80"></a>
+<a href="http://18.223.116.85:80">http://18.223.116.85:80</a>
 
 
 
 
-MySQL
-Username: Root
-Password: root
-Database: SCRUMDB
+<b>MySQL</b>
+<b>Username:</b> Root
+<b>Password:</b> root
+<b>Database:</b> SCRUMDB
 
 
 
 
-To Run MySQL
+<b>To Run MySQL</b>
 mysql -u root -p
 
 
-Webfiles go here
+<b>Webfiles go here</b>
 /var/www/html/index.html

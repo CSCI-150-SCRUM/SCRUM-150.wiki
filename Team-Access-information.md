@@ -23,8 +23,9 @@
 </ol>
 
 
-<b>Server IP</b>
+
 <table>
+<b>Server IP</b>
 <tr>
 <td><a href="18.223.116.85">18.223.116.85</a></td><br/>
 <td><a href="http://18.223.116.85:80">http://18.223.116.85:80</a></td>

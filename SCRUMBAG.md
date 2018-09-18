@@ -1,4 +1,4 @@
-<h1>SCRUM It Up</h1>
+
 
 <b>Navigation</b><br/>
 

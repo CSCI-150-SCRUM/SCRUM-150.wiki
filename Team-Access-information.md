@@ -35,8 +35,6 @@ div {
     border: 25px solid green;
     padding: 25px;
     margin: 25px;
-    <b>Webfiles go here</b><br/>
-    /var/www/html/index.html
 }
 <b>Webfiles go here</b><br/>
 /var/www/html/index.html

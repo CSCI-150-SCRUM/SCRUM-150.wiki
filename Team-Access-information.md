@@ -13,7 +13,7 @@
 
 <h4>How to connect to Server?<H4>
 <ol type="1">
-<b>Make Connection Key Private</b><br/>
+<b>Make Connection Key Private</b>
 <ol type="1">
 <li>chmod 400 SCRUM Project SSH Key.pem</li>
 </ol>

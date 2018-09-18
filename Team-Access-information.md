@@ -34,11 +34,9 @@
 <li><b>Database:</b> SCRUMDB<br/></li>
 </ul>
 
-<br/><br/>
 
 <b>To Run MySQL</b><br/>
 mysql -u root -p
-
 
 
 <b>Webfiles go here</b><br/>

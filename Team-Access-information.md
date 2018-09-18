@@ -15,6 +15,7 @@
 <b>Make Connection Key Private</b><br/>
 <ol type="1">
 <li>- chmod 400 SCRUM Project SSH Key.pem</li>
+</ol>
 
 <li><b>SSH Command</b></li>
 <ol>

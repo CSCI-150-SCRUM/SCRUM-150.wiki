@@ -11,7 +11,8 @@
 <b>OS</b><br/>
 - Ubuntu Linux 18.04.01 LTS
 
-
+<h4>How to connect to Server?<H4>
+<ol type="1">
 <b>Make Connection Key Private</b><br/>
 <ol type="1">
 <li>chmod 400 SCRUM Project SSH Key.pem</li>
@@ -21,7 +22,7 @@
 <ol type="1">
 <li>ssh -i "SCRUM Project SSH Key.pem" ubuntu@ec2-18-223-116-85.us-east-2.compute.amazonaws.com</li>
 </ol>
-
+</ol>
 
 
 <table>

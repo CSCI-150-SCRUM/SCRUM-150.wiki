@@ -69,7 +69,7 @@
       </ul> 
     <li>xi.  Point Assignment</li>
     <li>xii.  Point Modification</li>
-    </ul>
+    
 </ul>
 <li>3.  The system shall have the ability for an Administrator to assign a user to a Project, Story, Task List.</li>
 <li>4.	The system shall have the ability allow the Administrator to manage usernames and passwords.</li>

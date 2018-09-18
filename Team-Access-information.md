@@ -20,11 +20,12 @@
 
 
 <b>Server IP</b><br/>
+<table>
 <tr>
 <td><a href="18.223.116.85">18.223.116.85</a></td><br/>
 <td><a href="http://18.223.116.85:80">http://18.223.116.85:80</a></td>
 </tr>
-
+</table>
 
 
 <b>MySQL</b><br/>

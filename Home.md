@@ -20,11 +20,23 @@ we will be creating a website with logins for each user, new boards and moveable
 
 <tbody>
  <td>Week 2</td>
+</tbody>
+
+<tbody>
  <td>Week 3</td>
+</tbody>
+
+<tbody>
  <td>Week 4</td>
 </tbody>
 
+<tbody>
+ <td>Week 5</td>
+</tbody>
 
+<tbody>
+ <td>Week 6</td>
+</tbody>
 </table>
 <b>Feature backlog</b>
 

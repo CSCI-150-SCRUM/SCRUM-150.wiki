@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
 <body>
-    <head><b>AWS SCRUM Server Info</b></head>
+    <h2><b>AWS SCRUM Server Info</b></h2>
 
 <b>OS</b><br/>
 - Ubuntu Linux 18.04.01 LTS

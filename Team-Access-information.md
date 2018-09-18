@@ -42,4 +42,4 @@ mysql -u root -p
 /var/www/html/index.html
 
 </body>
-</html>>
+</html>

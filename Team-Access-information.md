@@ -23,7 +23,7 @@
 </ol>
 
 
-<b>Server IP</b><br/>
+<b>Server IP</b>
 <table>
 <tr>
 <td><a href="18.223.116.85">18.223.116.85</a></td><br/>

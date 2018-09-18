@@ -1,4 +1,4 @@
-<h>AWS SCRUM Server Info</h>
+<head><b>AWS SCRUM Server Info</b></head>
 
 <b>OS</b><br/>
 - Ubuntu Linux 18.04.01 LTS

@@ -13,11 +13,11 @@
 
 
 <b>Make Connection Key Private</b><br/>
-- chmod 400 SCRUM Project SSH Key.pem
-
-<b>SSH Command</b><br/>
-- ssh -i "SCRUM Project SSH Key.pem" ubuntu@ec2-18-223-116-85.us-east-2.compute.amazonaws.com
-
+<ol type="1">
+<li>- chmod 400 SCRUM Project SSH Key.pem</li>
+<li><b>SSH Command</b></li>
+<li>- ssh -i "SCRUM Project SSH Key.pem" ubuntu@ec2-18-223-116-85.us-east-2.compute.amazonaws.com</li>
+</ol>
 
 <b>Server IP</b><br/>
 <table>

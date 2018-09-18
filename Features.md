@@ -6,7 +6,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
 <body style="background-color:powderblue">
-    <h1>Features List</h1>
 
  
 <b>SCRUM Initiative – Business/Functional Requirements</b><br/><br/>

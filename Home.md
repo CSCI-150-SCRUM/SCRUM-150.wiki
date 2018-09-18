@@ -14,13 +14,14 @@ we will be creating a website with logins for each user, new boards and moveable
 <thead>
  <tr>
  <td>Week 1</td>
- <td>Week 2</td>
- <td>Week 3</td>
- <td>Week 4</td>
+
  </tr>
 </thead>
 
 <tbody>
+ <td>Week 2</td>
+ <td>Week 3</td>
+ <td>Week 4</td>
 </tbody>
 
 

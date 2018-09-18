@@ -34,7 +34,7 @@
 <li><b>Database:</b> SCRUMDB<br/></li>
 </ul>
 
-
+<br/>
 
 <b>To Run MySQL</b><br/>
 mysql -u root -p

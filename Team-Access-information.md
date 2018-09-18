@@ -34,12 +34,12 @@
 <li><b>Database:</b> SCRUMDB<br/></li>
 </ul>
 
-<br/>
+<br/><br/>
 
 <b>To Run MySQL</b><br/>
 mysql -u root -p
 
-<br/>
+
 
 <b>Webfiles go here</b><br/>
 /var/www/html/index.html

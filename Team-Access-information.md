@@ -20,17 +20,19 @@
 
 
 <b>Server IP</b><br/>
-<a href="18.223.116.85">18.223.116.85</a><br/>
-<a href="http://18.223.116.85:80">http://18.223.116.85:80</a>
+<ul>
+<li><a href="18.223.116.85">18.223.116.85</a></li><br/>
+<li><a href="http://18.223.116.85:80">http://18.223.116.85:80</a></li>
 
 
 
 
 <b>MySQL</b><br/>
-<b>Username:</b> Root<br/>
-<b>Password:</b> root<br/>
-<b>Database:</b> SCRUMDB<br/>
-
+<ul>
+<li><b>Username:</b> Root<br/></li>
+<li><b>Password:</b> root<br/></li>
+<li><b>Database:</b> SCRUMDB<br/></li>
+</ul>
 
 
 

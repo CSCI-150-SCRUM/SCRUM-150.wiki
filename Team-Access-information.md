@@ -12,6 +12,8 @@
 - Ubuntu Linux 18.04.01 LTS
 
 <h4>How to connect to Server?</H4>
+<li><b>SSH Windows:</b> Putty</li>
+<li><b>SSH Mac:</b> Terminal</li>
 <ol type="1">
 <b>Make Connection Key Private</b>
 <ol type="1">
@@ -19,8 +21,6 @@
 </ol>
 
 <b>SSH Command</b>
-<li><b>SSH Windows:</b> Putty</li>
-<li><b>SSH Mac:</b> Terminal</li>
 <ol type="1">
 <li>ssh -i "SCRUM Project SSH Key.pem" ubuntu@ec2-18-223-116-85.us-east-2.compute.amazonaws.com</li>
 </ol>

@@ -7,7 +7,7 @@
 
 </head>
 <body>
-<ol "reversed">
+<ol reversed>
   <li>9/18 TG - Added 28 new issues into the issue list.
   <li>9/18 TG - Added project change log to wiki pages.
   <li>9/18 TG - Expanded Home page in wiki to include more structure.

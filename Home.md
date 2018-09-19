@@ -18,7 +18,7 @@ we will be creating a website with logins for each user, new boards and moveable
 
 <b><li>Scope</li></b>
 
-<table>
+<li><table>
 <b>SCRUM Schedule</b>
 <thead>
  <td>Week:</td>
@@ -90,10 +90,10 @@ we will be creating a website with logins for each user, new boards and moveable
  <td><b>Burn Down Chart</b></td>
  <td></td>
 </tbody>
-</table>
+</table></li>
 
 
-<b>Feature backlog</b>
+<b><li>Feature backlog</li></b>
 
 
 

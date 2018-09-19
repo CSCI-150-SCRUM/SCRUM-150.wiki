@@ -7,11 +7,11 @@
 
 </head>
 <body>
-<ol type="1">
+<ul>
   <li>9/18 TG - Added 28 new issues into the issue list.
   <li>9/18 TG - Added project change log to wiki pages.
   <li>9/18 TG - Expanded Home page in wiki to include more structure.
   <li>9/17 TG - Added HTML Feature list to wiki.
-</ol>
+</ul>
 </body>
 </html>

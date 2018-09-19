@@ -49,5 +49,11 @@ mysql -u root -p
 <b>Webfiles go here</b><br/>
 /var/www/html/index.html
 
+
+<b>How to upload Files to Server?</b>
+<ul>
+<li>scp someFile someUser@someServer:/somePath/someFile
+</ul>
+
 </body>
 </html>

@@ -12,9 +12,9 @@ we will be creating a website with logins for each user, new boards and moveable
 <table>
 <b>SCRUM Schedule</b>
 <thead>
- <td>Week</td>
- <td>Topic</td>
- <td>Completed</td>
+ <td>Week:</td>
+ <td>Topic:</td>
+ <td>Completed:</td>
  <tr>
  <td>Week 1  9/17</td>
  <td><b>User Interface</b></td>

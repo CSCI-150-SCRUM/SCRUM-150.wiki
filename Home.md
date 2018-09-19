@@ -18,6 +18,8 @@ we will be creating a website with logins for each user, new boards and moveable
 
 <ol type="1">
 <b><li>Languages</li></b>
+</ol>
+<ol type="1">
 <li>HTML5</li>
 <li>CSS</li>
 <li>Python</li>
@@ -27,6 +29,8 @@ we will be creating a website with logins for each user, new boards and moveable
 
 <ol type="1">
 <b><li>Front-End</li></b>
+</ol>
+<ol type="1">
 <li>HTML5</li>
 <li>CSS</li>
 <li>JavaScript</li>
@@ -35,6 +39,8 @@ we will be creating a website with logins for each user, new boards and moveable
 
 <ol type="1">
 <b><li>Back-End</li></b>
+</ol>
+<ol type="1">
 <li>JavaScript</li>
 <li>Python</li>
 <li>MySQL</li>

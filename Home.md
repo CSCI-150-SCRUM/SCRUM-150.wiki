@@ -6,7 +6,7 @@
 <b>Navigation</b><br/>
 
 <ol type="1">
-<li><h3><b>Introduction</b><br/><h3></li>
+<h3><b><li>Introduction</li></b><br/><h3>
 This is a project to simplify the SCRUM Management process.
 we will be creating a website with logins for each user, new boards and moveable cards.
 

@@ -28,7 +28,7 @@
 
 
 <table>
-<b>Server IP</b>
+<b>Server IP Information</b>
 <thead>
 <td>IP</td>
 <td>IP + Http Port</td>

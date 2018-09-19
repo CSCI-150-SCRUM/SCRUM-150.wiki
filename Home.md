@@ -10,13 +10,13 @@
 This is a project to simplify the SCRUM Management process.
 we will be creating a website with logins for each user, new boards and moveable cards.
 
-<li><b>Description</b></li>
+<b><li>Description</li></b>
 
-<li><b>Scope</b></li>
+<b><li>Scope</li></b>
 
-<li><b>OverviewScope</b></li>
+<b><li>OverviewScope</li></b>
 
-<li><b>Scope</b></li>
+<b><li>Scope</li></b>
 
 <table>
 <b>SCRUM Schedule</b>

@@ -43,12 +43,14 @@
 
 
 <b>To Run MySQL</b><br/>
-mysql -u root -p
-
+<ul>
+<li>mysql -u root -p
+</ul>
 
 <b>Webfiles go here</b><br/>
-/var/www/html/index.html
-
+<ul>
+<li>/var/www/html/index.html
+</ul>
 
 <b>How to upload Files to Server?</b>
 <ul>

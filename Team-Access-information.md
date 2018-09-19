@@ -20,8 +20,8 @@
 <li>chmod 400 SCRUM Project SSH Key.pem</li>
 </ol>
 
-<b>SSH Command</b>
 <ol type="1">
+<b>SSH Command</b>
 <li>ssh -i "SCRUM Project SSH Key.pem" ubuntu@ec2-18-223-116-85.us-east-2.compute.amazonaws.com</li>
 </ol>
 </ol>

@@ -29,6 +29,11 @@
 
 <table>
 <b>Server IP</b>
+<thead>
+<td>IP</td>
+<td>IP + Http Port</td>
+<td>IP + DB Port</td>
+</thead>
 <tr>
 <td><a href="18.223.116.85">18.223.116.85</a></td><br/>
 <td><a href="http://18.223.116.85:80">http://18.223.116.85:80</a></td>

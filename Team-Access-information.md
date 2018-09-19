@@ -11,7 +11,7 @@
 <b>OS</b><br/>
 - Ubuntu Linux 18.04.01 LTS
 
-<h4>How to connect to Server?<H4>
+<h4>How to connect to Server?</H4>
 <ol type="1">
 <b>Make Connection Key Private</b>
 <ol type="1">

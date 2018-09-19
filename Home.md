@@ -5,9 +5,11 @@
 
 <b>Navigation</b><br/>
 
-<b>Description</b><br/>
+<ol type="1">
+<li><h3><b>Description</b><br/><h3></li>
 This is a project to simplify the SCRUM Management process.
 we will be creating a website with logins for each user, new boards and moveable cards.
+<li></li>
 
 <table>
 <b>SCRUM Schedule</b>

@@ -36,7 +36,7 @@
 
 <b>MySQL</b><br/>
 <ul>
-<li><b>Port:</b>3306</li>
+<li><b>Port:</b> 3306</li>
 <li><b>Username:</b> Root<br/></li>
 <li><b>Password:</b> root<br/></li>
 <li><b>Database:</b> SCRUMDB<br/></li>

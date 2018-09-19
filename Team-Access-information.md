@@ -19,6 +19,8 @@
 </ol>
 
 <b>SSH Command</b>
+<li><b>SSH Window:</b> Putty</li>
+<li><b>SSH Mac:</b> Terminal</li>
 <ol type="1">
 <li>ssh -i "SCRUM Project SSH Key.pem" ubuntu@ec2-18-223-116-85.us-east-2.compute.amazonaws.com</li>
 </ol>
@@ -36,6 +38,7 @@
 
 <b>MySQL</b><br/>
 <ul>
+<li><b>IDE:</b>DBeaver</li>
 <li><b>Port:</b> 3306</li>
 <li><b>Username:</b> Root<br/></li>
 <li><b>Password:</b> root<br/></li>

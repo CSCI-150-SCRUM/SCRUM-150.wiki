@@ -16,6 +16,31 @@ we will be creating a website with logins for each user, new boards and moveable
 
 <b><li>OverviewScope</li></b>
 
+<ol type="1">
+<b><li>Languages</li></b>
+<li>HTML5</li>
+<li>CSS</li>
+<li>Python</li>
+<li>JavaScript</li>
+<li>MySQL</li>
+</ol>
+
+<ol type="1">
+<b><li>Front-End</li></b>
+<li>HTML5</li>
+<li>CSS</li>
+<li>JavaScript</li>
+<li>Python</li>
+</ol>
+
+<ol type="1">
+<b><li>Back-End</li></b>
+<li>JavaScript</li>
+<li>Python</li>
+<li>MySQL</li>
+<li>Node.Js</li>
+</ol>
+
 <b><li>Scope</li></b>
 
 <li><table>

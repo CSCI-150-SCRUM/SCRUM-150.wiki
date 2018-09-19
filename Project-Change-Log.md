@@ -1,4 +1,4 @@
-<!DOCTYPE <!DOCTYPE html>
+<!DOCTYPE html>
 <html>
 <head>
     <meta charset="utf-8" />
@@ -7,7 +7,7 @@
 
 </head>
 <body>
-<ol type="1" reversed>
+<ol reversed>
   <li>9/18 TG - Added 28 new issues into the issue list.</li>
   <li>9/18 TG - Added project change log to wiki pages.</li>
   <li>9/18 TG - Expanded Home page in wiki to include more structure.</li>

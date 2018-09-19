@@ -31,7 +31,7 @@
 <b>Server IP Information</b>
 <thead>
 <td>IP</td>
-<td>IP + Http Port</td>
+<td>IP + HTTP Port</td>
 <td>IP + DB Port</td>
 </thead>
 <tr>

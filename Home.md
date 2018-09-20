@@ -26,9 +26,15 @@ we will be creating a website with logins for each user, new boards and moveable
 
 <a id="Description"><b><li>Description</li></b></a>
 
+<br/>
+<br/>
+
 <a id="Scope"><b><li>Scope</li></b></a>
 Allow multiple companies be able to create logins and utilize their own section of the website to track individual departments.
 The website will allow each department in the company to utilize their own SCRUM board with a burn down chart to keep track of the project and ensure that the project will meet the goals.
+
+<br/>
+<br/>
 
 <a id="Overview"><b><li>OverviewScope</li></b></a>
 <ul>
@@ -70,6 +76,9 @@ The website will allow each department in the company to utilize their own SCRUM
 
 </ul>
 
+<br/>
+<br/>
+
 <ol type="1">
 <a id="Languages"><b><li>Languages</li></b></a>
 <ol type="1">
@@ -101,6 +110,8 @@ The website will allow each department in the company to utilize their own SCRUM
 </ol>
 </ol>
 
+<br/>
+<br/>
 
 <a id="Schedule"><li><table></a>
 <b>SCRUM Schedule</b>
@@ -176,8 +187,13 @@ The website will allow each department in the company to utilize their own SCRUM
 </tbody>
 </table></li>
 
+<br/>
+<br/>
 
 <a id="Feature backlog"><b><li>Feature backlog</li></b></a>
+
+<br/>
+<br/>
 
 
 

@@ -4,6 +4,7 @@
 <head><b>ScrumBag</b></head><br/><br/>
 
 <b>Navigation</b><br/>
+<ol type="1">
 <li><a href="#Introduction">Introduction</a></li>
 <li><a href="#Description"> Description </a></li>
 <li><a href="#Scope"> Scope </a></li>
@@ -11,6 +12,7 @@
 <li><a href="#Languages"> Languages </a></li>
 <li><a href="#Schedule"> Schedule </a></li>
 <li><a href="#Feature backlog"> Feature backlog </a></li>
+</ol>
 
 <ol type="1">
 <a id="Introduction"><h3><b><li>Introduction</li></b><br/></h3></a>

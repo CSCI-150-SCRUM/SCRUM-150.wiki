@@ -140,49 +140,49 @@ The website will allow each department in the company to utilize their own SCRUM
 
 <tbody>
  <td>Week 4  10/8</td>
- <td><b>Permissions/ User Group</b></td>
+ <td><a href="#Permissions"><b>Permissions/ User Group</b></a></td>
  <td></td>
 </tbody>
 
 <tbody>
  <td>Week 5  10/15</td>
- <td><b>Permissions/ User Group</b></td>
+ <td><a href="#Permissions"><b>Permissions/ User Group</b></a></td>
  <td></td>
 </tbody>
 
 <tbody>
  <td>Week 6  10/22</td>
- <td><b>Permissions/ User Group</b></td>
+ <td><a href="#Permissions"><b>Permissions/ User Group</b></a></td>
  <td></td>
 </tbody>
 
 <tbody>
  <td>Week 7  10/29</td>
- <td><b>Database</b></td>
+ <td><a href="#Database"><b>Database</b></a></td>
  <td></td>
 </tbody>
 
 <tbody>
  <td>Week 8  11/5</td>
- <td><b>Database</b></td>
+ <td><a href="#Database"><b>Database</b></a></td>
  <td></td>
 </tbody>
 
 <tbody>
  <td>Week 9  11/12</td>
- <td><b>Database</b></td>
+ <td><a href="#Database"><b>Database</b></a></td>
  <td></td>
 </tbody>
 
 <tbody>
  <td>Week 10  11/19</td>
- <td><b>Burn Down Chart</b></td>
+ <td><a href="#Burndown"><b>Burn Down Chart</b></a></td>
  <td></td>
 </tbody>
 
 <tbody>
  <td>Week 11  11/26</td>
- <td><b>Burn Down Chart</b></td>
+ <td><a href="#Burndown"><b>Burn Down Chart</b></a></td>
  <td></td>
 </tbody>
 </table></li>

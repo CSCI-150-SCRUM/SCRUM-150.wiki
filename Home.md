@@ -4,6 +4,8 @@
 <head><b>ScrumBag</b></head><br/><br/>
 
 <b>Navigation</b><br/>
+<li><a href="Introduction">Introduction</a></li>
+
 
 <ol type="1">
 <h3 id=Introduction><b><li>Introduction</li></b><br/></h3>
@@ -129,6 +131,5 @@ we will be creating a website with logins for each user, new boards and moveable
 
 
 </ol>
-
 
 

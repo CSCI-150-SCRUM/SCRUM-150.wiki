@@ -152,7 +152,7 @@
   <ul><li>a.	Modification of any Projects, Stories, Tasks List, Point Movements, etc.</li></ul>
 <li>27.	The system will complete the transaction once the prompt has been approved.</li>
 <li>28.	The system will have the ability to export the table and the query results into Excel, PDF, JPEG, PowerPoint, etc.</li><br/>
-<b><u>Burn Down Chart (refer to Image below for reference)</b></u>
+<a id="Burndown"><b><u>Burn Down Chart (refer to Image below for reference)</b></u></a>
 <li>29.	The system shall have the ability to create a burn down chart for multiple Projects.</li>
 <li>30.	The system shall have the ability to create a burn down chart for each Project.</li>
 <li>31.	The system shall have the ability to consolidate multiple Projects into one Burn Down Chart.</li>

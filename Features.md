@@ -10,7 +10,7 @@
  
 <b>SCRUM Initiative – Business/Functional Requirements</b><br/><br/>
 
-<u><b>Permissions / User Groups</b></u><br/>
+<a id="Permissions"><u><b>Permissions / User Groups</b></u><br/></a>
 <ul>
 <li>1.	The system shall have the ability for a user to create permissions for Users / Groups:</li>
   <ul>
@@ -186,7 +186,7 @@
 <li>56.	The Burndown Chart will have the ability to determine the velocity of points (average) completed per day, week, month, and year.</li>
  
  <br>
-<u><b>Database</b><br/></u>
+<a id="Database"><u><b>Database</b><br/></u></a>
 <li>57.	The system shall be able to link directly into a database to extract and write data.</li>
 <li>58.	The system shall have redundancies in place to restore from a back-up or last know good save.</li>
 

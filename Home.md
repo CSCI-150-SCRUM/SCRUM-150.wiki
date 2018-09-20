@@ -121,20 +121,20 @@ The website will allow each department in the company to utilize their own SCRUM
  <td>Completed:</td>
  <tr>
  <td>Week 1  9/17</td>
- <td><b>User Interface</b></td>
+ <td><a href="User Interface"><b>User Interface</b></a></td>
  <td></td>
  </tr>
 </thead>
 
 <tbody>
  <td>Week 2  9/24</td>
- <td><b>User interface</b></td>
+ <td><a href="User Interface"><b>User interface</b></a></td>
  <td></td>
 </tbody>
 
 <tbody>
  <td>Week 3  10/1</td>
- <td><b>User Interface</b></td>
+ <td><a href="User Interface"><b>User Interface</b></a></td>
  <td></td>
 </tbody>
 

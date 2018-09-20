@@ -8,18 +8,18 @@
 
 
 <ol type="1">
-<h3 id=Introduction><b><li>Introduction</li></b><br/></h3>
+<a id=Introduction><h3><b><li>Introduction</li></b><br/></h3></a>
 This is a project to simplify the SCRUM Management process.
 we will be creating a website with logins for each user, new boards and moveable cards.
 
-<b><id=Description li>Description</li></b>
+<a id=Description><b><li>Description</li></b></a>
 
-<b><id=Scope li>Scope</li></b>
+<a id=Scope><b><li>Scope</li></b></a>
 
-<b><id=Overview li>OverviewScope</li></b>
+<a id=Overview><b><li>OverviewScope</li></b></a>
 
 <ol type="1">
-<b><id=" Languages li>Languages</li></b>
+<a id=Languages><b><li>Languages</li></b></a>
 <ol type="1">
 <li>HTML5</li>
 <li>CSS</li>
@@ -51,7 +51,7 @@ we will be creating a website with logins for each user, new boards and moveable
 
 <b><li>Scope</li></b>
 
-<id=Schedule li><table>
+<a id=Schedule><li><table></a>
 <b>SCRUM Schedule</b>
 <thead>
  <td>Week:</td>
@@ -126,10 +126,9 @@ we will be creating a website with logins for each user, new boards and moveable
 </table></li>
 
 
-<b><id=Feature backlogli>Feature backlog</li></b>
+<a id=Feature backlog><b><li>Feature backlog</li></b></a>
 
 
 
 </ol>
-
 

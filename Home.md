@@ -36,7 +36,7 @@ The website will allow each department in the company to utilize their own SCRUM
 <br/>
 <br/>
 
-<a id="Overview"><b><li>OverviewScope</li></b></a>
+<a id="Overview"><b><li>Overview</li></b></a>
 <ul>
 <li>Login Page</li>
 <ul>

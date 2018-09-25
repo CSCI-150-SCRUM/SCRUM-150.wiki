@@ -195,6 +195,4 @@ The website will allow each department in the company to utilize their own SCRUM
 <br/>
 <br/>
 
-
-
 </ol>

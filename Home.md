@@ -78,7 +78,7 @@ The website will allow each department in the company to utilize their own SCRUM
 
 <br/>
 <br/>
-
+<ol type="1">
 <ol type="1">
 <a id="Languages"><b><li>Languages</li></b></a>
 <ol type="1">

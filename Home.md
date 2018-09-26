@@ -109,7 +109,7 @@ The website will allow each department in the company to utilize their own SCRUM
 <li>Node.Js</li>
 </ol>
 </ol>
-
+</ol>
 <br/>
 <br/>
 

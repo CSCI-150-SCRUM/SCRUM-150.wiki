@@ -115,78 +115,73 @@ The website will allow each department in the company to utilize their own SCRUM
 
 <a id="Schedule"><li><table></a>
 <b>SCRUM Schedule</b>
-<thead>
- <td>Week:</td>
- <td>Topic:</td>
- <td>Completed:</td>
- <tr>
- <td>Week 1  9/17</td>
- <td><a href="User Interface"><b>User Interface</b></a></td>
- <td></td>
- </tr>
-</thead>
-
-<tbody>
- <td>Week 2  9/24</td>
- <td><a href="User Interface"><b>User interface</b></a></td>
- <td></td>
-</tbody>
-
-<tbody>
- <td>Week 3  10/1</td>
- <td><a href="User Interface"><b>User Interface</b></a></td>
- <td></td>
-</tbody>
-
-<tbody>
- <td>Week 4  10/8</td>
- <td><a href="#Permissions"><b>Permissions/ User Group</b></a></td>
- <td></td>
-</tbody>
-
-<tbody>
- <td>Week 5  10/15</td>
- <td><a href="#Permissions"><b>Permissions/ User Group</b></a></td>
- <td></td>
-</tbody>
-
-<tbody>
- <td>Week 6  10/22</td>
- <td><a href="#Permissions"><b>Permissions/ User Group</b></a></td>
- <td></td>
-</tbody>
-
-<tbody>
- <td>Week 7  10/29</td>
- <td><a href="#Database"><b>Database</b></a></td>
- <td></td>
-</tbody>
-
-<tbody>
- <td>Week 8  11/5</td>
- <td><a href="#Database"><b>Database</b></a></td>
- <td></td>
-</tbody>
-
-<tbody>
- <td>Week 9  11/12</td>
- <td><a href="#Database"><b>Database</b></a></td>
- <td></td>
-</tbody>
-
-<tbody>
- <td>Week 10  11/19</td>
- <td><a href="#Burndown"><b>Burn Down Chart</b></a></td>
- <td></td>
-</tbody>
-
-<tbody>
- <td>Week 11  11/26</td>
- <td><a href="#Burndown"><b>Burn Down Chart</b></a></td>
- <td></td>
-</tbody>
-</table></li>
-
+<table border="1px solid black">
+    <b>SCRUM Schedule</b>
+    <thead>
+        <tr>
+            <td>Week:</td>
+            <td>Topic:</td>
+            <td>Completed:</td>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Week 1 9/17</td>
+            <td><a href="wiki/User%20Interface"><b>User Interface</b></a></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>Week 2 9/24</td>
+            <td><a href="wiki/User%20Interface"><b>User interface</b></a></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>Week 3 10/1</td>
+            <td><a href="wiki/User%20Interface"><b>User Interface</b></a></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>Week 4 10/8</td>
+            <td><a href="#Permissions"><b>Permissions/ User Group</b></a></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>Week 5 10/15</td>
+            <td><a href="#Permissions"><b>Permissions/ User Group</b></a></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>Week 6 10/22</td>
+            <td><a href="#Permissions"><b>Permissions/ User Group</b></a></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>Week 7  10/29</td>
+            <td><a href="#Database"><b>Database</b></a></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>Week 8  11/5</td>
+            <td><a href="#Database"><b>Database</b></a></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>Week 9  11/12</td>
+            <td><a href="#Database"><b>Database</b></a></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>Week 10  11/19</td>
+            <td><a href="#Burndown"><b>Burn Down Chart</b></a></td>
+            <td></td>
+        </tr>
+         <tr>
+            <td>Week 11  11/26</td>
+            <td><a href="#Burndown"><b>Burn Down Chart</b></a></td>
+            <td></td>
+        </tr>
+    </tbody>
+</table>
 <br/>
 <br/>
 

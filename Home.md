@@ -92,22 +92,22 @@ The website will allow each department in the company to utilize their own SCRUM
 
 <ul>
 <b><li>Front-End</li></b>
-<ol type="1">
+<ul>
 <li>HTML5</li>
 <li>CSS</li>
 <li>JavaScript</li>
 <li>Python</li>
-</ol>
+</ul>
 </ul>
 
 <ul>
 <b><li>Back-End</li></b>
-<ol type="1">
+<ul>
 <li>JavaScript</li>
 <li>Python</li>
 <li>MySQL</li>
 <li>Node.Js</li>
-</ol>
+</ul>
 </ul>
 
 <br/>

@@ -78,7 +78,7 @@ The website will allow each department in the company to utilize their own SCRUM
 
 <br/>
 <br/>
-<ol type="1">
+
 <ol type="1">
 <a id="Languages"><b><li>Languages</li></b></a>
 <ol type="1">
@@ -90,7 +90,7 @@ The website will allow each department in the company to utilize their own SCRUM
 </ol>
 </ol>
 
-<ol type="1">
+<ul>
 <b><li>Front-End</li></b>
 <ol type="1">
 <li>HTML5</li>
@@ -98,9 +98,9 @@ The website will allow each department in the company to utilize their own SCRUM
 <li>JavaScript</li>
 <li>Python</li>
 </ol>
-</ol>
+</ul>
 
-<ol type="1">
+<ul>
 <b><li>Back-End</li></b>
 <ol type="1">
 <li>JavaScript</li>
@@ -108,8 +108,8 @@ The website will allow each department in the company to utilize their own SCRUM
 <li>MySQL</li>
 <li>Node.Js</li>
 </ol>
-</ol>
-</ol>
+</ul>
+
 <br/>
 <br/>
 

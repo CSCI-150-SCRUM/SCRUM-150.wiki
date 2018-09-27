@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 
-<head><b>ScrumBag</b></head><br/><br/>
+<head><h1>ScrumBag</h1></head><br/><br/>
 
 <b>Navigation</b><br/>
 <ol type="1">

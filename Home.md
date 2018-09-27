@@ -25,7 +25,7 @@ This is a project to simplify the SCRUM Management process.
 we will be creating a website with logins for each user, new boards and moveable cards.
 
 <a id="Description"><b><li>Description</li></b></a>
-
+SCRUM is a visual project management tool that helps teams conceptualize their work progress.   
 <br/>
 <br/>
 

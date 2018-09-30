@@ -3,7 +3,7 @@
 
 <head><h1>ScrumBag</h1></head><br/><br/>
 
-<b>Navigation</b><br/>
+<b><h2>Navigation</b></h2><br/>
 <ol type="1">
 <li><a href="#Introduction">Introduction</a></li>
 <li><a href="#Description"> Description </a></li>

@@ -22,7 +22,7 @@
 <ol type="1">
 <a id="Introduction"><h3><b><li>Introduction</li></b><br/></h3></a>
 ScrumBag is a web application that will allow users to organize projects in a concise, easy-to-understand manner. The objective of this application is to simplify the SCRUM Management process by incorporating unique user logins, drag-and-drop task cards, and the ability to view, but not modify, other teams' current progress. 
-
+<br>
 
 <a id="Description"><h3><b><li>Description</li></b></h3></a>
 SCRUM is a visual project management tool that helps teams conceptualize their work progress. Essentially, a large project is added and them broken into smaller, more manageable tasks that are assigned to users. Each project is housed with its own "board."
@@ -30,7 +30,7 @@ SCRUM is a visual project management tool that helps teams conceptualize their w
 <br>
 The tasks are confined to sections that identify if they are yet to be assigned, in progress, backlogged, or done. This allows users to easily identify what has been accomplished and what needs to be addressed. Additionally, each of the task cards include a point value which indicates how long that particular task will take to complete. 
 <br/>
-<br/>
+
 
 <a id="Scope"><h3><b><li>Scope</li></b></h3></a>
 ScrumBag is marketed to companies who want to organize their teams to better achieve their goals. The site will allow multiple companies be able to create logins to utilize their own section of the website to track individual departments and those departments' projects. 
@@ -39,8 +39,6 @@ ScrumBag is marketed to companies who want to organize their teams to better ach
 Each board will be individualized to the team that it was assigned to and will include a burn down chart to keep track of the project and ensure that all of the goals of that particular project will be met.
 
 
-<br/>
-<br/>
 
 <a id="Overview"><h3><b><li>Overview</li></b></h3></a>
 
@@ -97,7 +95,6 @@ Each board will be individualized to the team that it was assigned to and will i
 
 
 <br/>
-<br/>
 
 
 <a id="Languages"><h3><b><li>Languages</li></h3></b></a>
@@ -131,8 +128,6 @@ Each board will be individualized to the team that it was assigned to and will i
 </ul>
 </ul>
 
-<br/>
-<br/>
 
 </div>
 
@@ -208,7 +203,6 @@ Each board will be individualized to the team that it was assigned to and will i
     </tbody>
 </table>
 </div>
-<br/>
 <br/>
 
 <a id="Feature backlog"><h3><b><li>Feature backlog</li></b></h3></a>

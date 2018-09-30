@@ -109,7 +109,7 @@ Each board will be individualized to the team that it was assigned to and will i
 <li>JavaScript</li>
 <li>MySQL</li>
 </ol>
-
+<br>
 
 <ul>
 <b><li>Front-End</li></b>

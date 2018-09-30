@@ -135,7 +135,7 @@ Each board will be individualized to the team that it was assigned to and will i
 <b>SCRUM Schedule</b></h3>
 <div>
 <table>
-<table border="1px solid black">
+<table>
     <b>SCRUM Schedule</b>
     <thead>
         <tr>

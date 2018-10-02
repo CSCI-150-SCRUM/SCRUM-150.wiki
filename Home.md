@@ -14,9 +14,9 @@
 <li><a href="#Feature backlog"> Feature backlog </a></li>
   <ul>
   <li><a href="#User Interface">User Interface</a></li>
-  <li><a href="#Permissions">User Interface</a></li>
-  <li><a href="#Burndown">User Interface</a></li>
-  <li><a href="#Database">User Interface</a></li>
+  <li><a href="#Permissions">Permissions</a></li>
+  <li><a href="#Burndown">BurnDown</a></li>
+  <li><a href="#Database">Database</a></li>
   </ul>
 </ol>
 <br/>

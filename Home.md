@@ -402,7 +402,7 @@ Each board will be individualized to the team that it was assigned to and will i
 <br>
 <li>57.	The system shall be able to link directly into a database to extract and write data.</li>
 <li>58.	The system shall have redundancies in place to restore from a back-up or last know good save.</li>
-
+</ul>
 
 <br/>
 <div>

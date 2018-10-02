@@ -18,6 +18,7 @@
   <li><a href="#Burndown">BurnDown</a></li>
   <li><a href="#Database">Database</a></li>
   </ul>
+<li><a href="#Functional Requirements">Functional Requirements</a></li>
 </ol>
 <br/>
 <br/>
@@ -404,7 +405,7 @@ Each board will be individualized to the team that it was assigned to and will i
 
 
 <br/>
-<br/>
+<div>
 <a id="Functional Requirements"><h3><b><li>Functional Requirements</li></b></h3></a>
 <ul>
      <li><b>FR1</b>
@@ -472,5 +473,6 @@ Each board will be individualized to the team that it was assigned to and will i
           Admin can create teams
         </li>
 </ul>
+</div>
 
 </ol>

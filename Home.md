@@ -147,17 +147,17 @@ Each board will be individualized to the team that it was assigned to and will i
     <tbody>
         <tr>
             <td>Week 1 9/17</td>
-            <td><a href="wiki/User%20Interface"><b>User Interface</b></a></td>
+            <td><a href="#Interface"><b>User Interface</b></a></td>
             <td></td>
         </tr>
         <tr>
             <td>Week 2 9/24</td>
-            <td><a href="wiki/User%20Interface"><b>User interface</b></a></td>
+            <td><a href="#Interface"><b>User interface</b></a></td>
             <td></td>
         </tr>
         <tr>
             <td>Week 3 10/1</td>
-            <td><a href="wiki/User%20Interface"><b>User Interface</b></a></td>
+            <td><a href="#Interface"><b>User Interface</b></a></td>
             <td></td>
         </tr>
         <tr>
@@ -327,7 +327,9 @@ Each board will be individualized to the team that it was assigned to and will i
     <ul>
     <li>i.  From Field and To Field</li>
     </ul>
-    <ul><ul></ul>
+      <ul>
+        <ul>
+        </ul>
       <li>1.  Widget (Calendar)</li>
       <li>2.  Free Form Field with acceptable Date Formats.</li>
     </ul> 

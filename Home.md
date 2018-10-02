@@ -405,5 +405,72 @@ Each board will be individualized to the team that it was assigned to and will i
 
 <br/>
 <br/>
+<a id="Functional Requirements"><h3><b><li>Functional Requirements</li></b></h3></a>
+<ul>
+     <li><b>FR1</b>
+        <br>
+        User accesses website URL
+     </li>
+     <li><b>FR2</b>
+         <br>
+         User Creates account based on their personal employee information.
+     </li>
+     <li><b>FR3</b>
+        <br>
+        User can retrieve password through employee email (?)
+     </li>
+     <li><b>FR4</b>
+         <br>
+         Web application displays "existing projects" page after user login. 
+     </li>
+     <li><b>FR5</b>
+          <br>
+          User can select any existing project to view
+     </li>
+     <li><b>FR6</b>
+         <br>
+         User accesses their team's page and can modify the task cards
+      </li>
+      <li><b>FR7</b>
+        <br>
+        User can create task card that includes: points, person assigned to it, type of task, details
+      </li>
+      <li><b>FR8</b>
+        <br>
+        User can drag and drop task card into the appropriate section of the project
+      </li>
+      <li><b>FR9</b>
+         <br>
+         User can delete task card
+      </li>
+      <li><b>FR10</b>
+         <br>
+         User can view analysis chart to review progress and estimated completion time
+      </li>
+      <li><b>FR11</b>
+          <br>
+         Administrator access URL
+      </li>
+      <li><b>FR12</b>
+         <br>
+         Admin has ability to create admin account
+      </li>
+      <li><b>FR13</b>
+          <br>
+          Admin can initialize employee accounts
+       </li>
+      <li><b>FR14</b>
+          <br>
+          Admin can create new projects: REQUIREMENTS 
+      </li>
+      <li><b>FR15</b>
+            <br>
+          Admin can delete projects
+       </li>
+       <li><b>FR16</b>
+          <br>
+          Admin can create teams
+        </li>
+</ul>
 
 </ol>

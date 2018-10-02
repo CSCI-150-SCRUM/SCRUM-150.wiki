@@ -482,4 +482,4 @@ Each board will be individualized to the team that it was assigned to and will i
 <img src="https://cdn.discordapp.com/attachments/489227896909594628/492516674134605864/Scrum_Diagram.jpeg">
 </ol>
 
-<img src="https://drive.google.com/file/d/1_bWkBwNMlQya69JljlF7huyO39cHphsm/view?usp=sharing">
+<img src="https://drive.google.com/file/d/13fpoT3B3tHIsd2hapZCPR2q850nKYJAw/view?usp=sharing">

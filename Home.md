@@ -19,7 +19,7 @@
   <li><a href="#Database">Database</a></li>
   </ul>
 </ol>
-<li><a href="#Functional Requirements">Functional Requirements</a></li>
+<ul><a href="#Functional Requirements">Functional Requirements</a></ul>
 <br/>
 <br/>
 <br/>

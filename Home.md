@@ -206,7 +206,6 @@ Each board will be individualized to the team that it was assigned to and will i
 <br/>
 
 <a id="Feature backlog"><h3><b><li>Feature backlog</li></b></h3></a>
-<b>SCRUM Initiative – Business/Functional Requirements</b><br/><br/>
 
 <a id="Permissions"><u><b>Permissions / User Groups</b></u><br/></a>
 <ul>

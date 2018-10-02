@@ -8,6 +8,10 @@
 </head>
 <body>
 <ul>
+  <li>10/1 TG - Updated Feature List, Updated HTML Formatting Issues.
+  <li>10/1 TG - Updated Home Page, Fixed Schedule.
+  <li>10/1 TG - Removed Team Access page.
+  <li>10/1 TG - Edited Home page, Updated Feature Backlog.
   <li>9/18 TG - Added 28 new issues into the issue list.
   <li>9/18 TG - Added project change log to wiki pages.
   <li>9/18 TG - Expanded Home page in wiki to include more structure.

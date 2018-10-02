@@ -270,7 +270,7 @@ Each board will be individualized to the team that it was assigned to and will i
   <li>b.  Assign Passwords</li>
   <li>c.  Modify User Accounts User Interface (refer to Image below for reference)</li>
   </ul>
-<li><a id="User Interface"><u><b>User Interface</b></u></a></li>
+<a id="User Interface"><u><b>User Interface</b></u></a></br>
 <li>5.	The system shall have the ability for display a splash screen upon opening the application.</li>
 <li>6.	The system shall prompt the user to enter a user name and password.</li>
 <li>7.	The system shall validate the username and password for accuracy.</li>

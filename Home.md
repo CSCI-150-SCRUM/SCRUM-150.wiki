@@ -18,8 +18,8 @@
   <li><a href="#Burndown">BurnDown</a></li>
   <li><a href="#Database">Database</a></li>
   </ul>
-</ol>
 <ul><a href="#Functional Requirements">Functional Requirements</a></ul>
+</ol>
 <br/>
 <br/>
 <br/>

@@ -147,17 +147,17 @@ Each board will be individualized to the team that it was assigned to and will i
     <tbody>
         <tr>
             <td>Week 1 9/17</td>
-            <td><a href="#Interface"><b>User Interface</b></a></td>
+            <td><a href="#User Interface"><b>User Interface</b></a></td>
             <td></td>
         </tr>
         <tr>
             <td>Week 2 9/24</td>
-            <td><a href="#Interface"><b>User interface</b></a></td>
+            <td><a href="#User Interface"><b>User interface</b></a></td>
             <td></td>
         </tr>
         <tr>
             <td>Week 3 10/1</td>
-            <td><a href="#Interface"><b>User Interface</b></a></td>
+            <td><a href="#User Interface"><b>User Interface</b></a></td>
             <td></td>
         </tr>
         <tr>
@@ -270,7 +270,7 @@ Each board will be individualized to the team that it was assigned to and will i
   <li>b.  Assign Passwords</li>
   <li>c.  Modify User Accounts User Interface (refer to Image below for reference)</li>
   </ul>
-<a id="User Interface"><u><b>User Interface</b></u></a>
+<li><a id="User Interface"><u><b>User Interface</b></u></a></li>
 <li>5.	The system shall have the ability for display a splash screen upon opening the application.</li>
 <li>6.	The system shall prompt the user to enter a user name and password.</li>
 <li>7.	The system shall validate the username and password for accuracy.</li>

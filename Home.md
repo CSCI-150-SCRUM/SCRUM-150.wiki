@@ -13,13 +13,13 @@
 <li><a href="#Schedule"> Schedule </a></li>
 <li><a href="#Feature backlog"> Feature backlog </a></li>
    <div>
-  <ul>
+  <ol type="1">
   <li><a href="#User Interface">User Interface</a></li>
   <li><a href="#Permissions">Permissions</a></li>
   <li><a href="#Burndown">BurnDown</a></li>
   <li><a href="#Database">Database</a></li>
-   </div>
-  </ul>
+   </ul>
+     </div>
 <li><a href="#Functional Requirements">Functional Requirements</a></li>
 <li><a href="#Diagrams">Diagrams</a></li>
 </ol>

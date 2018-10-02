@@ -12,13 +12,16 @@
 <li><a href="#Languages"> Languages </a></li>
 <li><a href="#Schedule"> Schedule </a></li>
 <li><a href="#Feature backlog"> Feature backlog </a></li>
+   <div>
   <ul>
   <li><a href="#User Interface">User Interface</a></li>
   <li><a href="#Permissions">Permissions</a></li>
   <li><a href="#Burndown">BurnDown</a></li>
   <li><a href="#Database">Database</a></li>
+   </div>
   </ul>
-<ul><a href="#Functional Requirements">Functional Requirements</a></ul>
+<li><a href="#Functional Requirements">Functional Requirements</a></li>
+<li><a href="#Diagrams">Diagrams</a></li>
 </ol>
 <br/>
 <br/>
@@ -475,4 +478,6 @@ Each board will be individualized to the team that it was assigned to and will i
 </ul>
 </div>
 
+<a id="Diagrams"><h3><b><li>Diagrams</li></b></h3></a>
+<img src="https://cdn.discordapp.com/attachments/489227896909594628/492516674134605864/Scrum_Diagram.jpeg">
 </ol>

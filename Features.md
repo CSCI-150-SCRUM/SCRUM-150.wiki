@@ -73,7 +73,10 @@
   <li>b.  Assign Passwords</li>
   <li>c.  Modify User Accounts User Interface (refer to Image below for reference)</li>
   </ul>
+<br>
 <a id="User Interface"><u><b>User Interface</b></u></a>
+<br>
+<br>
 <li>5.	The system shall have the ability for display a splash screen upon opening the application.</li>
 <li>6.	The system shall prompt the user to enter a user name and password.</li>
 <li>7.	The system shall validate the username and password for accuracy.</li>
@@ -153,7 +156,9 @@
   <ul><li>a.	Modification of any Projects, Stories, Tasks List, Point Movements, etc.</li></ul>
 <li>27.	The system will complete the transaction once the prompt has been approved.</li>
 <li>28.	The system will have the ability to export the table and the query results into Excel, PDF, JPEG, PowerPoint, etc.</li><br/>
+
 <a id="Burndown"><b><u>Burn Down Chart (refer to Image below for reference)</b></u></a>
+<br>
 <li>29.	The system shall have the ability to create a burn down chart for multiple Projects.</li>
 <li>30.	The system shall have the ability to create a burn down chart for each Project.</li>
 <li>31.	The system shall have the ability to consolidate multiple Projects into one Burn Down Chart.</li>
@@ -188,6 +193,7 @@
  
  <br>
 <a id="Database"><u><b>Database</b><br/></u></a>
+<br>
 <li>57.	The system shall be able to link directly into a database to extract and write data.</li>
 <li>58.	The system shall have redundancies in place to restore from a back-up or last know good save.</li>
 

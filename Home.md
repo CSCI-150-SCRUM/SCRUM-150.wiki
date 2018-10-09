@@ -5,7 +5,7 @@
 <link rel="stylesheet" type="text/css" href="https://drive.google.com/file/d/1esLPXnCiuOOm82G95Y4t0tci_B7NFmpq/view?usp=sharing">
 <h1>ScrumBag</h1>
 </head><br/><br/>
-<a href="https://github.com/CSCI-150-SCRUM/SCRUM-150/wiki/Features#User Interface">test</a>
+
 <b><h2>Navigation</b></h2><br/>
 <ol type="1">
 <li><a href="#Introduction">Introduction</a></li>

@@ -18,7 +18,7 @@
   <li><a href="#Permissions">Permissions</a></li>
   <li><a href="#Burndown">BurnDown</a></li>
   <li><a href="#Database">Database</a></li>
-   </ul>
+   </ol>
      </div>
 <li><a href="#Functional Requirements">Functional Requirements</a></li>
 <li><a href="#Diagrams">Diagrams</a></li>
@@ -484,4 +484,3 @@ Each board will be individualized to the team that it was assigned to and will i
 <pre><b>Wireframe</b></pre>
 <img src="https://vectr.com/mnutter5/e10Axd5Z13.svg?width=640&height=640&select=c6bA26mF">
 </ol>
-

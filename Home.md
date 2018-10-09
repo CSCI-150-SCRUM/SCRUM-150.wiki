@@ -2,7 +2,7 @@
 <html lang="en">
 
 <head>
-<link rel="stylesheet" type="text/css" href="https://drive.google.com/file/d/1esLPXnCiuOOm82G95Y4t0tci_B7NFmpq/view?usp=sharing">
+<link rel="home" type="text/css" href="https://drive.google.com/file/d/1esLPXnCiuOOm82G95Y4t0tci_B7NFmpq/view?usp=sharing">
 <h1>ScrumBag</h1>
 </head><br/><br/>
 

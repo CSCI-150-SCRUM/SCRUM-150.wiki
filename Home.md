@@ -479,8 +479,9 @@ Each board will be individualized to the team that it was assigned to and will i
 </div>
 
 <a id="Diagrams"><h3><b><li>Diagrams</li></b></h3></a>
+<pre><b>Use Case Diagram</b></pre>
 <img src="https://cdn.discordapp.com/attachments/489227896909594628/492516674134605864/Scrum_Diagram.jpeg">
-<br><br>
+<pre><b>Wireframe</b></pre>
 <img src="https://vectr.com/mnutter5/e10Axd5Z13.svg?width=640&height=640&select=c6bA26mF">
 </ol>
 

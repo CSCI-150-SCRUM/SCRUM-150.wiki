@@ -551,7 +551,7 @@ Scrum management has a flexible hierarchy that consists of Dreams, Novels, Epics
 
 <a id="Diagrams"><h2><b><li>Diagrams</li></b></h2></a>
 <pre><b>Use Case Diagram</b></pre>
-<img src="https://cdn.discordapp.com/attachments/489227896909594628/492516674134605864/Scrum_Diagram.jpeg">
+<img src="https://media.discordapp.net/attachments/489227896909594628/500058060555943936/Use_Case_Diagram.jpeg?width=548&height=518">
 <pre><b>Wireframe</b></pre>
 <img src="https://vectr.com/mnutter5/e10Axd5Z13.svg?width=640&height=640&select=c6bA26mF">
 </ol>

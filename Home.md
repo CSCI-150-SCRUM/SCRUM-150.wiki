@@ -10,26 +10,14 @@
 <ol type="1">
 <li><a href="#Introduction">Introduction</a></li>
 <li><a href="#Description"> Description </a></li>
-<li><a href="#Scope"> Scope </a></li>
+<li><a href="#Requirements">Requirements</a></li>
 <li><a href="#Overview"> Overview </a></li>
 <li><a href="#Languages"> Languages </a></li>
 <li><a href="#Schedule"> Schedule </a></li>
-<li><a href="#Feature backlog"> Feature backlog </a></li>
-   
-  <ol>
-  <li><a href="#User Interface">User Interface</a></li>
-  <li><a href="#Permissions">Permissions</a></li>
-  <li><a href="#Burndown">BurnDown</a></li>
-  <li><a href="#Database">Database</a></li>
-   </ol>
-<li><a href="#Functional Requirements">Functional Requirements</a></li>
+
 <li><a href="#Diagrams">Diagrams</a></li>
 </ol>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
+
 
 <ol type="1">
 <a id="Introduction"><h2><b><li>Introduction</li></b><br/></h2></a>
@@ -56,10 +44,9 @@
 <br>
              The following sections will break down the aspects of the Scrum method and how this web application will 
              implement the method. 
-     
-
-
 <br>
+<br>
+<a href="#navigation">Back to Top</a>
 
 <a id="Description"><h2><b><li>Description</li></b></h2></a>
 <div>
@@ -118,24 +105,327 @@ Scrum management has a flexible hierarchy that consists of Dreams, Novels, Epics
                  Able to view all projects. Only able to modify projects where they are on the team.
        </ul>
     </div>
+
 </div>
+<br>
+<a href="#navigation">Back to Top</a>
 
 <a id="Requirements"><h2><b><li>Requirements</li></b></h2></a>
 <div>
-    <ul>
-       <li><h3> Requirements</h3></li>
-           <p>
-              
+<details>
+<summary>User Interface Requirements</summary>
+    <p>
+       <b>ID:UIR1</b>
+       <br>
+       <em>Main Window</em>
+    </p>
+    <blockquote>
+        <ul>
+           <li>Description: After navigating to the URL the initial page is shown. </li>
+           <li>Rationale: In order for the user to see the page.</li>
+           <li>Dependency: None</li>
+        </ul>
+    </blockquote>
+    <p>
+       <b>ID:UIR2</b>
+       <br>
+       <em>Navigation Bar</em>
+    </p>
+    <blockquote>
+        <ul>
+           <li>Description: At the top of the page, a navigation bar is shown that has the option to Login, Register, or go to the homepage. </li>
+           <li>Rationale: In order for the user to navigate.</li>
+           <li>Dependency: UIR1</li>
+        </ul>
+    </blockquote>
+<p>
+       <b>ID:UIR3</b>
+       <br>
+       <em>Home Page</em>
+    </p>
+    <blockquote>
+        <ul>
+           <li>Description: The user can navigate to the homepage where they can create a new project. </li>
+           <li>Rationale: In order to create a new project.</li>
+           <li>Dependency: UIR1, UIR2</li>
+        </ul>
+    </blockquote>
+<p>
+       <b>ID:UIR4</b>
+       <br>
+       <em>Register Page</em>
+    </p>
+    <blockquote>
+        <ul>
+           <li>Description: The user can register their account using their name, email, username, and password. </li>
+           <li>Rationale: In order to create an account.</li>
+           <li>Dependency: UIR1</li>
+        </ul>
+    </blockquote>
+<p>
+       <b>ID:UIR5</b>
+       <br>
+       <em>Login Page</em>
+    </p>
+    <blockquote>
+        <ul>
+           <li>Description: The user can log in using their unique username and password. </li>
+           <li>Rationale: In order to log in to their account.</li>
+           <li>Dependency: UIR1, UIR4</li>
+        </ul>
+    </blockquote>
+    <p>
+       <b>ID:UIR6</b>
+       <br>
+       <em>Create Project</em>
+    </p>
+    <blockquote>
+        <ul>
+           <li>Description: The ability for the user or administrator to create a project. Information that must be 
+            provided is: project name, project description, total project points.</li>
+           <li>Rationale: To create projects</li>
+           <li>Dependency: UIR1, UIR5</li>
+        </ul>
+    </blockquote>
+<p>
+       <b>ID:UIR7</b>
+       <br>
+       <em>Existing Projects Page</em>
+    </p>
+    <blockquote>
+        <ul>
+           <li>Description: Display of the current projects being worked on within the entire company.</li>
+           <li>Rationale: In order for the user to see other projects or navigate to their own project.</li>
+           <li>Dependency: UIR1, UIR5, UIR6</li>
+        </ul>
+    </blockquote>
+<p>
+       <b>ID:UIR8</b>
+       <br>
+       <em>Create Task Page</em>
+    </p>
+    <blockquote>
+        <ul>
+           <li>Description: Create task card. Information required is: Task Description, Points Assigned, Person Assigned. 
+              </li>
+           <li>Rationale: Tasks are required to complete a project.</li>
+           <li>Dependency: UIR1, UIR5, UIR6</li>
+        </ul>
+    </blockquote>
+<p>
+       <b>ID:UIR9</b>
+       <br>
+       <em>Scrum Dashboard</em>
+    </p>
+    <blockquote>
+        <ul>
+           <li>Description: The page will have all of a unique project's task cards and information. The dashboard will 
+              contain the columns: Sprint Backlog, Doing, Done, and Information Locked
+              </li>
+           <li>Rationale: Tasks are organized within the Scrum board.</li>
+           <li>Dependency: UIR1, UIR5, UIR6, UIR8</li>
+        </ul>
+    </blockquote>
+      </details>        
 </div>
-ScrumBag is marketed to companies who want to organize their teams to better achieve their goals. The site will allow multiple companies be able to create logins to utilize their own section of the website to track individual departments and those departments' projects. 
+<div>
+<details>
+<summary>Functional Requirements</summary>
+    <p>
+       <b>ID:FR1</b>
+       <br>
+       <em>Create User</em>
+    </p>
+    <blockquote>
+        <ul>
+           <li>Description: The administrator has the ability to create a user. </li>
+           <li>Rationale: In order for the user to register.</li>
+           <li>Dependency: None</li>
+        </ul>
+    </blockquote>
+    <p>
+       <b>ID:FR2</b>
+       <br>
+       <em>User Registration</em>
+    </p>
+    <blockquote>
+        <ul>
+           <li>Description: Users have the ability to register their account using their employee information. </li>
+           <li>Rationale: In order for the user to register.</li>
+           <li>Dependency: FR1</li>
+        </ul>
+    </blockquote>
+<p>
+       <b>ID:FR3</b>
+       <br>
+       <em>User Login</em>
+    </p>
+    <blockquote>
+        <ul>
+           <li>Description: The user can login to access information. </li>
+           <li>Rationale: In order for the user to log in.</li>
+           <li>Dependency: FR1, FR2</li>
+        </ul>
+    </blockquote>
+<p>
+       <b>ID:FR4</b>
+       <br>
+       <em>Delete User</em>
+    </p>
+    <blockquote>
+        <ul>
+           <li>Description: Administrator has ability to delete user. </li>
+           <li>Rationale: In order to delete users.</li>
+           <li>Dependency: FR1</li>
+        </ul>
+    </blockquote>
+<p>
+       <b>ID:FR5</b>
+       <br>
+       <em>Create Groups</em>
+    </p>
+    <blockquote>
+        <ul>
+           <li>Description: The administrator has the ability to create groups of users. </li>
+           <li>Rationale: In order to form groups.</li>
+           <li>Dependency: FR1, FR4</li>
+        </ul>
+    </blockquote>
+    <p>
+       <b>ID:FR6</b>
+       <br>
+       <em>Delete/Modify Groups</em>
+    </p>
+    <blockquote>
+        <ul>
+           <li>Description: The administrator has the ability to delete/modify groups.</li>
+           <li>Rationale: To modify or delete groups.</li>
+           <li>Dependency: FR1, FR4, FR5</li>
+        </ul>
+    </blockquote>
+<p>
+       <b>ID:FR7</b>
+       <br>
+       <em>Assign/Modify permissions</em>
+    </p>
+    <blockquote>
+        <ul>
+           <li>Description: The administrator has the ability to assign permissions to users/groups.</li>
+           <li>Rationale: In order for users/groups to be able to modify their tasks/projects.</li>
+           <li>Dependency: FR1, FR5</li>
+        </ul>
+    </blockquote>
+<p>
+       <b>ID:FR8</b>
+       <br>
+       <em>Assign a User to a Project/Story/Task</em>
+    </p>
+    <blockquote>
+        <ul>
+           <li>Description: The administrator has the ability to assign a user to a project/story/task 
+              </li>
+           <li>Rationale: To assign a user to a project/story/task</li>
+           <li>Dependency: UIR1, UIR5</li>
+        </ul>
+    </blockquote>
+<p>
+       <b>ID:FR9</b>
+       <br>
+       <em>Manage Username/Passwords</em>
+    </p>
+    <blockquote>
+        <ul>
+           <li>Description: The administrator has the ability to reset, assign, and modify user accounts and passwords.
+              </li>
+           <li>Rationale: To reset user accounts and passwords.</li>
+           <li>Dependency: FR1, FR2</li>
+        </ul>
+    </blockquote>
+<p>
+       <b>ID:FR10</b>
+       <br>
+       <em>Modify quadrants to the Scrum Dashboard</em>
+    </p>
+    <blockquote>
+        <ul>
+           <li>Description: Administrator has ability to add or remove quadrants to the Scrum dashboard. </li>
+           <li>Rationale: To increase the amount of columns</li>
+           <li>Dependency: None</li>
+        </ul>
+    </blockquote>
+<p>
+       <b>ID:FR11</b>
+       <br>
+       <em>Modify Quadrant Name</em>
+    </p>
+    <blockquote>
+        <ul>
+           <li>Description: The administrator has the ability to modify the header of a scrum dashboard quadrant. </li>
+           <li>Rationale: To personalize the scrum dashboard.</li>
+           <li>Dependency: FR10</li>
+        </ul>
+    </blockquote>
+    <p>
+       <b>ID:FR12</b>
+       <br>
+       <em>Create Items</em>
+    </p>
+    <blockquote>
+        <ul>
+           <li>Description: When logged in, all users have the ability to create projects, stories, and task lists to groups they are assigned to. </li>
+           <li>Rationale: To create task, project, or story.</li>
+           <li>Dependency: FR1, FR3, FR5</li>
+        </ul>
+    </blockquote>
+<p>
+       <b>ID:FR13</b>
+       <br>
+       <em>Modify Points</em>
+    </p>
+    <blockquote>
+        <ul>
+           <li>Description: When logged in, the user has the ability to add or remove points from the projects, stories, and task lists they are assigned to. </li>
+           <li>Rationale: In order for users/groups to be able to modify their tasks/projects.</li>
+           <li>Dependency: FR1, FR3, FR5</li>
+        </ul>
+    </blockquote>
+<p>
+       <b>ID:FR14</b>
+       <br>
+       <em>Ability to modify task card position</em>
+    </p>
+    <blockquote>
+        <ul>
+           <li>Description: The user, when logged in has the ability to change their assigned tasks to different quadrants on the scrum dashboard.
+              </li>
+           <li>Rationale: To organize the scrum dashboard</li>
+           <li>Dependency: UIR1, UIR5</li>
+        </ul>
+    </blockquote>
+<p>
+       <b>ID:FR9</b>
+       <br>
+       <em>Guest Access</em>
+    </p>
+    <blockquote>
+        <ul>
+           <li>Description: Guests have the ability to see all existing projects, but do not have the ability to modify anything.
+              </li>
+           <li>Rationale: To have guests access the site.</li>
+           <li>Dependency: FR12</li>
+        </ul>
+    </blockquote>
+  </details>            
+</div>
+
+
 <br>
-<br>
-Each board will be individualized to the team that it was assigned to and will include a burn down chart to keep track of the project and ensure that all of the goals of that particular project will be met.
+<a href="#navigation">Back to Top</a>
 
 
-
-<a id="Overview"><h3><b><li>Overview</li></b></h3></a>
-
+<a id="Overview"><h2><b><li>Overview</li></b></h2></a>
+<details>
+<summary>General Overview</summary>
 <div>
 <ul>
 <li>Login Page</li>
@@ -186,12 +476,14 @@ Each board will be individualized to the team that it was assigned to and will i
 </ul>
 </ul>
 </div>
+</details>
+
+<br>
+<a href="#navigation">Back to Top</a>
 
 
-<br/>
 
-
-<a id="Languages"><h3><b><li>Languages</li></h3></b></a>
+<a id="Languages"><h2><b><li>Languages</li></h2></b></a>
 <div>
 <ol type="1">
 <li>HTML5</li>
@@ -225,346 +517,44 @@ Each board will be individualized to the team that it was assigned to and will i
 
 </div>
 
-<h3><a id="Schedule"><li></a>
-<b>SCRUM Schedule</b></h3>
-<div>
-<table>
-<table>
-    <b>SCRUM Schedule</b>
-    <thead>
-        <tr>
-            <td>Week:</td>
-            <td>Topic:</td>
-            <td>Completed:</td>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td>Week 1 9/17</td>
-            <td><a href="#User Interface"><b>User Interface</b></a></td>
-            <td></td>
-        </tr>
-        <tr>
-            <td>Week 2 9/24</td>
-            <td><a href="#User Interface"><b>User interface</b></a></td>
-            <td></td>
-        </tr>
-        <tr>
-            <td>Week 3 10/1</td>
-            <td><a href="#User Interface"><b>User Interface</b></a></td>
-            <td></td>
-        </tr>
-        <tr>
-            <td>Week 4 10/8</td>
-            <td><a href="#Permissions"><b>Permissions/ User Group</b></a></td>
-            <td></td>
-        </tr>
-        <tr>
-            <td>Week 5 10/15</td>
-            <td><a href="#Permissions"><b>Permissions/ User Group</b></a></td>
-            <td></td>
-        </tr>
-        <tr>
-            <td>Week 6 10/22</td>
-            <td><a href="#Permissions"><b>Permissions/ User Group</b></a></td>
-            <td></td>
-        </tr>
-        <tr>
-            <td>Week 7  10/29</td>
-            <td><a href="#Database"><b>Database</b></a></td>
-            <td></td>
-        </tr>
-        <tr>
-            <td>Week 8  11/5</td>
-            <td><a href="#Database"><b>Database</b></a></td>
-            <td></td>
-        </tr>
-        <tr>
-            <td>Week 9  11/12</td>
-            <td><a href="#Database"><b>Database</b></a></td>
-            <td></td>
-        </tr>
-        <tr>
-            <td>Week 10  11/19</td>
-            <td><a href="#Burndown"><b>Burn Down Chart</b></a></td>
-            <td></td>
-        </tr>
-         <tr>
-            <td>Week 11  11/26</td>
-            <td><a href="#Burndown"><b>Burn Down Chart</b></a></td>
-            <td></td>
-        </tr>
-    </tbody>
-</table>
-</div>
-<br/>
+<br>
+<a href="#navigation">Back to Top</a>
 
-<a id="Feature backlog"><h3><b><li>Feature backlog</li></b></h3></a>
-
-<a id="Permissions"><u><b>Permissions / User Groups</b></u><br/></a>
-<ul>
-<li>1.	The system shall have the ability for a user to create permissions for Users / Groups:</li>
-  <ul>
-  <li>a. Administrator – Full Control</li>
-    <ul>
-    <li>i. Ability to Create Users</li>
-    <li>ii.  Ability to Modify Users (delete)</li>
-    <li>iii. Ability to Create Groups</li>
-    <li>iv.  Ability to Modify Groups</li>
-    <li>v.  Ability to Assign Permissions to Users / Groups</li>
-    <li>vi.  Ability to Modify Permissions to Users / Groups</li>
-    <li>vii.  Include “All User – Edit” Permissions</li>
-    </ul>
-  <li>b.  User – Edit</li>
-    <ul>
-    <li>i.  Ability to Create Projects, Stories, Tasks List</li>
-    <li>ii.  Ability to Modify & Manage Projects, Stories, Tasks List</li>
+<h2><a id="Schedule"><li></a>
+<b>Project Schedule</b></h2>
+<h3>Milestone 1:</h3>
+    <p>
       <ul>
-      <li>1.  Delete Projects, Delete Stories, Delete Tasks from Tasks List. </li>
-      <li>2.  Add and Remove Points from Projects, Stories, Task List</li>
+        <li>Wiki Page</li>
+        <li>Login/Register Page</li>
       </ul>
-    <li>c.  Guest – Read Only</li>
+    </p>
+<h3>Milestone 2:</h3>
+   <p>
       <ul>
-      <li>i.  Ability to View all Projects, Stories, Tasks List but no access to modify.</li>
+        <li>CSS Sytle</li>
+        <li>Framework for all pages</li>
+        <li>Further Functionality</li>
       </ul>
-    </ul>
-  </ul>  
-  <li>2.  The system shall have the ability to Date & Time Stamp with User Name whenever any user modifications (create, delete, permissions, etc.) are made.</li>
-    <ul>
-    <li>a.  This is to include:</li>
+    </p>
+<h3>Final Presentation:</h3>
+   <p>
       <ul>
-      <li>i.  User Creation</li>
-      <li>ii. User Assignment to Groups</li>
-      <li>iii.  Group Creation</li>
-      <li>iv.  Group Modifications</li>
-      <li>v.  Project Creation</li>
-      <li>vi.  Project Modifications</li>
-      <li>vii.  Story Creation</li>
-      <li>viii.  Story Modification</li>
-        <ul>
-        <li>1.  Add new stories</li>
-        <li>2.  Delete stories</li>
-        <li>3.  Update points for Story</li>
-        </ul>
-    <li>ix.  Task List Creation</li>
-    <li>x.  Task List Modification</li>
-      <ul>
-      <li>1.  Add new tasks</li>
-      <li>2.  Delete tasks</li>
-      <li>3.  Update points for Tasks</li>
-      </ul> 
-    <li>xi.  Point Assignment</li>
-    <li>xii.  Point Modification</li>
-    </ul>
-</ul>
-<li>3.  The system shall have the ability for an Administrator to assign a user to a Project, Story, Task List.</li>
-<li>4.	The system shall have the ability allow the Administrator to manage usernames and passwords.</li>
-  <ul>
-  <li>a.  Reset Passwords</li>
-  <li>b.  Assign Passwords</li>
-  <li>c.  Modify User Accounts User Interface (refer to Image below for reference)</li>
-  </ul>
-<br>
-<a id="User Interface"><u><b>User Interface</b></u></a>
-<br>
-<br>
-<li>5.	The system shall have the ability for display a splash screen upon opening the application.</li>
-<li>6.	The system shall prompt the user to enter a user name and password.</li>
-<li>7.	The system shall validate the username and password for accuracy.</li>
-  <ul>
-  <li>a.  In inaccurate after 5 login attempts, the system shall disable future login attempts until the administrator resets the password.</li>
-  <li>b.  The system shall have the ability send a notification to the administrator to reset the password.</li>
-  </ul>
-<li>8.	The system shall have the ability for the user to create a Project / multiple Projects.</li>
-<li>9.	The system shall have the ability for the user to designate Total Points for the Project.</li>
-<li>10.	The system shall have the ability for the user to create a Story / multiple Stories.</li>
-<li>11.	The system shall have the ability for the user to designate Total Points for the Story.</li>
-<li>12.	The system shall have the ability for the user to create a Task List.</li>
-<li>13.	The system shall have the ability for the user to designate points per each Task in the Task List.</li>
-<li>14.	The system shall have the ability to sum the points for the Task List and update the Story / Stories and Project / Projects.</li>
-<li>15.	The system shall have the ability to sum the points for the Task List and validate against the Story / Stories and Project / Projects for accuracy (make certain points match from bottom to top).</li>
-<li>16.	The system shall have the ability for a user to update the points per task and aggregate the total points for the said Story and Project.</li>
-<li>17.	The system will be designed to incorporate the following into the Tasks List (table with the following column headers / field names):</li>
-  <ul>
-  <li>a.  Sprint</li>
-  <li>b.  Employee</li>
-  <li>c.  Story</li>
-  <li>d.  Task Name</li>
-  <li>e.  Date Assigned</li>
-  <li>f.  Date Completed</li>
-  <li>g.  Days to Complete</li>
-  <li>h.  Points Assigned</li>
-  <li>i.  Points Completed</li>
-  </ul>
-<li>18.	The system shall have the ability for a user to sort the UI Table (ascending and/or descending) based on the headers / field names on BR # 13.</li>
-<li>19.	The Scrum Dashboard will have at minimum 8 separate quadrants.</li>
-  <ul>
-  <li>a.  These quadrants will house Projects, Stories, Tasks List.</li>
-  </ul>
-<li>20.  The Scrum Dashboard will have the ability for an Administrator to add quadrants.</li>
-<li>21.  The Scrum Dashboard will have the ability for an Administrator to remove quadrants.</li>
-<li>22.  The Scrum Dashboard will have the ability for an Administrator to name each quadrant.</li>
-  <ul>
-  <li>a.  Default Names:</li>
-    <ul>
-    <li>i.  Dreams</li>
-    <li>ii.  Novels</li>
-    <li>iii.  Epics</li>
-    <li>iv.  Stories</li>
-    <li>v.  Sprint Backlog</li>
-    <li>vi.  Doing</li>
-    <li>vii.  Done</li>
-    <li>viii.  Information Locked</li>
-    </ul>
-</ul>
-<li>23.	The Scrum Dashboard will have a search feature / widget to query and obtain specific data:</li>
-  <ul>
-  <li>a.  User Name with all corresponding Projects, Stories, Tasks List, and aggregate of all points.</li>
-  <li>b.  Date with all corresponding Projects, Stories, Tasks List, and aggregate of all points.</li>
-    <ul>
-    <li>i.  From Field and To Field</li>
-    </ul>
-      <ul>
-        <ul>
-        </ul>
-      <li>1.  Widget (Calendar)</li>
-      <li>2.  Free Form Field with acceptable Date Formats.</li>
-    </ul> 
-      <li>c.  Projects with aggregate of all Stories, Task Lists and all points.</li>
-      <li>d.  Stories with aggregate of all Projects, Task Lists and all points.</li>
-      <li>e.  Task List with aggregate of all Projects, Stories, and all points. </li> 
-    </ul>
-<li>24.  The system shall have the ability for a user to Drag & Drop Projects, Stories, Tasks Lists, etc. through all the quadrants.</li>
-<ul>
-<li>a.  The system shall automatically Date & Timestamp with the user’s name whenever a Drag & Drop transaction has occurred.</li></ul>
-<li>25.  The system shall have the appropriate format in place to allow access from various mediums.</li>   
-  <ul>
-    <li>a.  This is to include:</li> 
-    <ul>
-    <li>i.  Tablet</li>
-    <li>ii.  PC</li>
-    <li>iii.  Mobile Phone (iOS and Android)</li></ul>
-    </ul>
-<li>26.	The system will have the ability to prompt for confirmation whenever a change is made:</li>
-  <ul><li>a.	Modification of any Projects, Stories, Tasks List, Point Movements, etc.</li></ul>
-<li>27.	The system will complete the transaction once the prompt has been approved.</li>
-<li>28.	The system will have the ability to export the table and the query results into Excel, PDF, JPEG, PowerPoint, etc.</li><br/>
-
-<a id="Burndown"><b><u>Burn Down Chart (refer to Image below for reference)</b></u></a>
-<br>
-<li>29.	The system shall have the ability to create a burn down chart for multiple Projects.</li>
-<li>30.	The system shall have the ability to create a burn down chart for each Project.</li>
-<li>31.	The system shall have the ability to consolidate multiple Projects into one Burn Down Chart.</li>
-<li>32.	The Burndown Chart will be formatted as a combination chart:</li>
-<ul>
-<li>a.	Columns and Line Graph.</li>
-</ul>
-<li>33.	The Burndown Chart will consist of Points Completed Per Day formatted in a Column Chart on the X axis.</li>
-<li>34.	The Burndown Chart will display the Days of the Project on the X axis.</li>
-<li>35.	The Burndown Chart will display the Total Points on the Y axis.</li>
-<li>36.	The Burndown Chart will display the Points Completed on the Y axis.</li>
-<li>37.	The Burndown will have the ability to subtract the “Actual Points” from the “Remaining Actual Points” and illustrate this as a line graph burning down.</li>
-<li>38.	The Burndown will have the ability to subtract the “Planned Points” from the “Remaining Planned Points” and illustrate as a line graph burning down.</li>
-<li>39.	The Burndown Chart will be able to forecast the completion of Actual Points via a line graph to a specific date. </li>
-<li>40.	The Burndown Chart will be able to forecast the completion of Planned Points via a line graph to a specific date. </li>
-<li>41.	The system shall be able to aggregate all Stories, Task Lists, and associated Points and illustrate on Burn Down Chart.</li>
-<li>42.	The aggregation of the Projects, Stories, and Tasks List will occur in real time. </li>
-<li>43.	The system shall have the ability to export all data, i.e., charts, tables, visualizations, etc., to Excel, PDF, JPEG, PowerPoint, etc. </li>
-<li>44.	The system shall have the ability to format the data for printing purposes.</li>
-<li>45.	The system shall have the ability to obtain the average points completed within any given time frame.</li>
-<li>46.	The Burndown Chart will have the ability to aggregate the Total Task Per User.</li>
-<li>47.	The Burndown Chart will have the ability to aggregate the Total Assigned Points Per User.</li>
-<li>48.	The Burndown Chart will have the ability to aggregate the Total Points Completed Per User. </li>
-<li>49.	The Burndown Chart will have the ability to aggregate the above information as it pertains to Sprints.</li>
-<li>50.	The Burndown Chart will have the ability to count and sum the Total New Projects created per User. </li>
-<li>51.	The Burndown Chart will have the ability to count and sum the Total New Stories created per User. </li>
-<li>52.	The Burndown Chart will have the ability to count and sum the Total New Tasks created per User. </li>
-<li>53.	The Burndown Chart will have the ability to count and sum the Total Modifications Made to a Project per User.</li>
-<li>54.	The Burndown Chart will have the ability to count and sum the Total Modifications Made to a Story per User.</li>
-<li>55.	The Burndown Chart will have the ability to count and sum the Total Modifications Made to the Task Lis per User.</li>
-<li>56.	The Burndown Chart will have the ability to determine the velocity of points (average) completed per day, week, month, and year.</li>
- 
- <br>
-<a id="Database"><u><b>Database</b><br/></u></a>
-<br>
-<li>57.	The system shall be able to link directly into a database to extract and write data.</li>
-<li>58.	The system shall have redundancies in place to restore from a back-up or last know good save.</li>
-</ul>
-
-<br/>
-<div>
-<a id="Functional Requirements"><h3><b><li>Functional Requirements</li></b></h3></a>
-<ul>
-     <li><b>FR1</b>
-        <br>
-        User accesses website URL
-     </li>
-     <li><b>FR2</b>
-         <br>
-         User Creates account based on their personal employee information.
-     </li>
-     <li><b>FR3</b>
-        <br>
-        User can retrieve password through employee email (?)
-     </li>
-     <li><b>FR4</b>
-         <br>
-         Web application displays "existing projects" page after user login. 
-     </li>
-     <li><b>FR5</b>
-          <br>
-          User can select any existing project to view
-     </li>
-     <li><b>FR6</b>
-         <br>
-         User accesses their team's page and can modify the task cards
-      </li>
-      <li><b>FR7</b>
-        <br>
-        User can create task card that includes: points, person assigned to it, type of task, details
-      </li>
-      <li><b>FR8</b>
-        <br>
-        User can drag and drop task card into the appropriate section of the project
-      </li>
-      <li><b>FR9</b>
-         <br>
-         User can delete task card
-      </li>
-      <li><b>FR10</b>
-         <br>
-         User can view analysis chart to review progress and estimated completion time
-      </li>
-      <li><b>FR11</b>
-          <br>
-         Administrator access URL
-      </li>
-      <li><b>FR12</b>
-         <br>
-         Admin has ability to create admin account
-      </li>
-      <li><b>FR13</b>
-          <br>
-          Admin can initialize employee accounts
-       </li>
-      <li><b>FR14</b>
-          <br>
-          Admin can create new projects: REQUIREMENTS 
-      </li>
-      <li><b>FR15</b>
-            <br>
-          Admin can delete projects
-       </li>
-       <li><b>FR16</b>
-          <br>
-          Admin can create teams
-        </li>
-</ul>
+         <li>Ability to create project, stories, tasks</li>
+         <li>Drag-and-Drop functionality</li>
+      </ul>
+   </p>
 </div>
 
-<a id="Diagrams"><h3><b><li>Diagrams</li></b></h3></a>
+<br>
+<a href="#navigation">Back to Top</a>
+
+<a id="Diagrams"><h2><b><li>Diagrams</li></b></h2></a>
 <pre><b>Use Case Diagram</b></pre>
 <img src="https://cdn.discordapp.com/attachments/489227896909594628/492516674134605864/Scrum_Diagram.jpeg">
 <pre><b>Wireframe</b></pre>
 <img src="https://vectr.com/mnutter5/e10Axd5Z13.svg?width=640&height=640&select=c6bA26mF">
 </ol>
+
+<br>
+<a href="#navigation">Back to Top</a>

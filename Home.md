@@ -32,19 +32,101 @@
 <br/>
 
 <ol type="1">
-<a id="Introduction"><h3><b><li>Introduction</li></b><br/></h3></a>
-ScrumBag is a web application that will allow users to organize projects in a concise, easy-to-understand manner. The objective of this application is to simplify the SCRUM Management process by incorporating unique user logins, drag-and-drop task cards, and the ability to view, but not modify, other teams' current progress. 
+<a id="Introduction"><h2><b><li>Introduction</li></b><br/></h2></a>
+     
+<h3>Purpose</h3>
+<br>
+             ScrumBag is a web-based application that allows teams to work together using the Scrum Management Technique 
+             in a real-time environment. The objective of this application is to simplify the Scrum Management process by 
+             incorporating unique user logins, drag-and-drop task cards, and the ability to view, but not modify, other 
+             teams' current progress. This wiki will further detail how the application will be implemented and the 
+             features that will be included. 
+<br>
+<h3>Scope</h3>
+<br>
+             The Scrum Management System is a model of the agile method that uses incremental development methods to break 
+             smaller-scale projects into individual tasks that are assigned to users. As this is for project management 
+             and therefore teams, the intended user is a company with smaller teams.
+             <br>
+             The company administrator will initialize all of the employees and indicate what teams that are applicable to 
+             the individual employee. Each employee registers with the program and the database connects that unique 
+             employee with their tasks, projects, and teams. 
+<br>
+          <h3>Overview</h3>
+<br>
+             The following sections will break down the aspects of the Scrum method and how this web application will 
+             implement the method. 
+     
+
+
 <br>
 
-<a id="Description"><h3><b><li>Description</li></b></h3></a>
-SCRUM is a visual project management tool that helps teams conceptualize their work progress. Essentially, a large project is added and them broken into smaller, more manageable tasks that are assigned to users. Each project is housed with its own "board."
+<a id="Description"><h2><b><li>Description</li></b></h2></a>
+<div>
+<h3>Scrum Terminology</h3><br>
+Scrum management has a flexible hierarchy that consists of Dreams, Novels, Epics, Stories, and Tasks using sprints.
 <br>
-<br>
-The tasks are confined to sections that identify if they are yet to be assigned, in progress, backlogged, or done. This allows users to easily identify what has been accomplished and what needs to be addressed. Additionally, each of the task cards include a point value which indicates how long that particular task will take to complete. 
-<br/>
+      <div>
+        <ul>
+          <li><b>Sprints:</b></li>
+			A time measurement (can be 2-3 weeks) where certain tasks are scheduled to be worked on. At the 
+                        end of the sprint the team's project is reviewed for progress.
+          <li><b>Dreams:</b></li> 
+			The ultimate goal that you want to achieve but it is not well defined.
+          <li><b>Novels:</b></li>
+			A large project that is broken into multiple epics(chapters). Novels have a bit more direction 
+                         than Dreams but they are still abstract.
+          <li><b>Epics:</b></li>
+			A large scale project that can be broken down further into stories. Epics begin the process of 
+                        defining a basic outline and overall goal. 
+          <li><b>Stories:</b></li>
+			Also known as projects. Stories have main goal to achieve and when put together they fulfill their 
+                        Epic parent. 
+          <li><b>Tasks:</b></li>
+			Small, assigned items that are organized into columns which identify the progress that they have 
+                        made. Each task is assigned a point value which coordinates with how long the task should take to 
+                        complete.
+          <li><b>Project Board:</b></li>
+			Each project will have a virtual board that includes columns where the tasks are placed. The 
+                        columns available to users will be: Sprint Backlog, Doing, Done, and Information Locked.
+                       <div>
+                        <ul>
+			    <li>Sprint Backlog:</li>
+				The tasks that need to be completed in the current sprint. 
+			   <li>Doing:</li>
+				Tasks that have been assigned to a team/person that is in progress.
+			   <li>Done:</li>
+				Completed task.
+			   <li>Information Locked:</li>
+				When a task cannot be completed for some reason, the task is locked until the issue can be 
+                                solved. 
+                       </ul>
+         </ul>
+      </div>
 
 
-<a id="Scope"><h3><b><li>Scope</li></b></h3></a>
+<h3>Scrum Hierarchy</h3>
+<img src="https://vectr.com/mnutter5/e10Axd5Z13.svg?width=640&height=640&select=eZNJFpyJL">
+<h3>Scrum Users</h3>
+   <div>  
+       <ul>
+           <li>Administrator</li>
+                 Able to enter employee information, assign and create projects/tasks.
+           <li>Manager</li>
+                 Able to view and modify all projects of the teams they manage.
+           <li>Employee</li>
+                 Able to view all projects. Only able to modify projects where they are on the team.
+       </ul>
+    </div>
+</div>
+
+<a id="Requirements"><h2><b><li>Requirements</li></b></h2></a>
+<div>
+    <ul>
+       <li><h3> Requirements</h3></li>
+           <p>
+              
+</div>
 ScrumBag is marketed to companies who want to organize their teams to better achieve their goals. The site will allow multiple companies be able to create logins to utilize their own section of the website to track individual departments and those departments' projects. 
 <br>
 <br>

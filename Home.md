@@ -554,6 +554,27 @@ Scrum management has a flexible hierarchy that consists of Dreams, Novels, Epics
 <img src="https://media.discordapp.net/attachments/489227896909594628/500058060555943936/Use_Case_Diagram.jpeg?width=548&height=518">
 <pre><b>Wireframe</b></pre>
 <img src="https://vectr.com/mnutter5/e10Axd5Z13.svg?width=640&height=640&select=c6bA26mF">
+<pre><b>Page Examples</b></pre>
+<em>Add an employee</em>
+<br>
+<img src="https://cdn.vectr.com/kristenlabrie/aGx8wRgDC.png?maxwidth=400&maxheight=400&a22Pk8s77v">
+<br>
+<em>Start a new project</em>
+<br>
+<img src="https://cdn.vectr.com/kristenlabrie/a5yPDF0VG.png?maxwidth=400&maxheight=400&f66SnX87qA">
+<br>
+<em>Scrum Board</em>
+<br>
+<img src="https://vectr.com/mnutter5/e10Axd5Z13.svg?width=400&height=400&select=e10Axd5Z13page0">
+<br>
+<em>Existing projects page</em>
+<br>
+<img src="https://vectr.com/mnutter5/e10Axd5Z13.svg?width=400&height=400&select=aMq60F57">
+<br>
+<em>Login Page</em>
+<br>
+<img src="https://vectr.com/mnutter5/e10Axd5Z13.svg?width=500&height=450&select=b1loSjFq15">
+<br>
 </ol>
 
 <br>

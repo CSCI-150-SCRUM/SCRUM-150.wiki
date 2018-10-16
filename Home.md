@@ -91,7 +91,7 @@ Scrum management has a flexible hierarchy that consists of Dreams, Novels, Epics
          </ul>
       </div>
 
-
+</div>
 <h3>Scrum Hierarchy</h3>
 <img src="https://vectr.com/mnutter5/e10Axd5Z13.svg?width=628&height=342&select=eZNJFpyJL">
 <h3>Scrum Users</h3>
@@ -106,7 +106,6 @@ Scrum management has a flexible hierarchy that consists of Dreams, Novels, Epics
        </ul>
     </div>
 
-</div>
 <br>
 <a href="#navigation">Back to Top</a>
 

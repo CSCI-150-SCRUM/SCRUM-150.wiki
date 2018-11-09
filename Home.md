@@ -36,9 +36,8 @@
              smaller-scale projects into individual tasks that are assigned to users. As this is for project management 
              and therefore teams, the intended user is a company with smaller teams.
              <br>
-             The company administrator will initialize all of the employees and indicate what teams that are applicable to 
-             the individual employee. Each employee registers with the program and the database connects that unique 
-             employee with their tasks, projects, and teams. 
+             <br>
+             Each user will have the ability to create projects and tasks and to access any other active projects.
 <br>
           <h3>Overview</h3>
 <br>
@@ -94,17 +93,7 @@ Scrum management has a flexible hierarchy that consists of Dreams, Novels, Epics
 </div>
 <h3>Scrum Hierarchy</h3>
 <img src="https://vectr.com/mnutter5/e10Axd5Z13.svg?width=628&height=342&select=eZNJFpyJL">
-<h3>Scrum Users</h3>
-   <div>  
-       <ul>
-           <li>Administrator</li>
-                 Able to enter employee information, assign and create projects/tasks.
-           <li>Manager</li>
-                 Able to view and modify all projects of the teams they manage.
-           <li>Employee</li>
-                 Able to view all projects. Only able to modify projects where they are on the team.
-       </ul>
-    </div>
+
 
 <br>
 <a href="#navigation">Back to Top</a>
@@ -156,7 +145,7 @@ Scrum management has a flexible hierarchy that consists of Dreams, Novels, Epics
     </p>
     <blockquote>
         <ul>
-           <li>Description: The user can register their account using their name, email, username, and password. </li>
+           <li>Description: The user can register their account using their name, age, and email. </li>
            <li>Rationale: In order to create an account.</li>
            <li>Dependency: UIR1</li>
         </ul>
@@ -168,7 +157,7 @@ Scrum management has a flexible hierarchy that consists of Dreams, Novels, Epics
     </p>
     <blockquote>
         <ul>
-           <li>Description: The user can log in using their unique username and password. </li>
+           <li>Description: The user can log in using their name. </li>
            <li>Rationale: In order to log in to their account.</li>
            <li>Dependency: UIR1, UIR4</li>
         </ul>
@@ -180,7 +169,7 @@ Scrum management has a flexible hierarchy that consists of Dreams, Novels, Epics
     </p>
     <blockquote>
         <ul>
-           <li>Description: The ability for the user or administrator to create a project. Information that must be 
+           <li>Description: The ability for the user to create a project. Information that must be 
             provided is: project name, project description, total project points.</li>
            <li>Rationale: To create projects</li>
            <li>Dependency: UIR1, UIR5</li>
@@ -237,7 +226,7 @@ Scrum management has a flexible hierarchy that consists of Dreams, Novels, Epics
     </p>
     <blockquote>
         <ul>
-           <li>Description: The administrator has the ability to create a user. </li>
+           <li>Description: Each new user has the ability to create a user. </li>
            <li>Rationale: In order for the user to register.</li>
            <li>Dependency: None</li>
         </ul>
@@ -266,56 +255,12 @@ Scrum management has a flexible hierarchy that consists of Dreams, Novels, Epics
            <li>Dependency: FR1, FR2</li>
         </ul>
     </blockquote>
+
+      
+
+   
 <p>
        <b>ID:FR4</b>
-       <br>
-       <em>Delete User</em>
-    </p>
-    <blockquote>
-        <ul>
-           <li>Description: Administrator has ability to delete user. </li>
-           <li>Rationale: In order to delete users.</li>
-           <li>Dependency: FR1</li>
-        </ul>
-    </blockquote>
-<p>
-       <b>ID:FR5</b>
-       <br>
-       <em>Create Groups</em>
-    </p>
-    <blockquote>
-        <ul>
-           <li>Description: The administrator has the ability to create groups of users. </li>
-           <li>Rationale: In order to form groups.</li>
-           <li>Dependency: FR1, FR4</li>
-        </ul>
-    </blockquote>
-    <p>
-       <b>ID:FR6</b>
-       <br>
-       <em>Delete/Modify Groups</em>
-    </p>
-    <blockquote>
-        <ul>
-           <li>Description: The administrator has the ability to delete/modify groups.</li>
-           <li>Rationale: To modify or delete groups.</li>
-           <li>Dependency: FR1, FR4, FR5</li>
-        </ul>
-    </blockquote>
-<p>
-       <b>ID:FR7</b>
-       <br>
-       <em>Assign/Modify permissions</em>
-    </p>
-    <blockquote>
-        <ul>
-           <li>Description: The administrator has the ability to assign permissions to users/groups.</li>
-           <li>Rationale: In order for users/groups to be able to modify their tasks/projects.</li>
-           <li>Dependency: FR1, FR5</li>
-        </ul>
-    </blockquote>
-<p>
-       <b>ID:FR8</b>
        <br>
        <em>Assign a User to a Project/Story/Task</em>
     </p>
@@ -324,48 +269,35 @@ Scrum management has a flexible hierarchy that consists of Dreams, Novels, Epics
            <li>Description: The administrator has the ability to assign a user to a project/story/task 
               </li>
            <li>Rationale: To assign a user to a project/story/task</li>
-           <li>Dependency: UIR1, UIR5</li>
+           <li>Dependency: UIR1</li>
         </ul>
     </blockquote>
 <p>
-       <b>ID:FR9</b>
-       <br>
-       <em>Manage Username/Passwords</em>
-    </p>
-    <blockquote>
-        <ul>
-           <li>Description: The administrator has the ability to reset, assign, and modify user accounts and passwords.
-              </li>
-           <li>Rationale: To reset user accounts and passwords.</li>
-           <li>Dependency: FR1, FR2</li>
-        </ul>
-    </blockquote>
-<p>
-       <b>ID:FR10</b>
+       <b>ID:FR5</b>
        <br>
        <em>Modify quadrants to the Scrum Dashboard</em>
     </p>
     <blockquote>
         <ul>
-           <li>Description: Administrator has ability to add or remove quadrants to the Scrum dashboard. </li>
+           <li>Description: The user has ability to add or remove quadrants to the Scrum dashboard. </li>
            <li>Rationale: To increase the amount of columns</li>
            <li>Dependency: None</li>
         </ul>
     </blockquote>
 <p>
-       <b>ID:FR11</b>
+       <b>ID:FR6</b>
        <br>
        <em>Modify Quadrant Name</em>
     </p>
     <blockquote>
         <ul>
-           <li>Description: The administrator has the ability to modify the header of a scrum dashboard quadrant. </li>
+           <li>Description: The user has the ability to modify the header of a scrum dashboard quadrant. </li>
            <li>Rationale: To personalize the scrum dashboard.</li>
-           <li>Dependency: FR10</li>
+           <li>Dependency:</li>
         </ul>
     </blockquote>
     <p>
-       <b>ID:FR12</b>
+       <b>ID:FR7</b>
        <br>
        <em>Create Items</em>
     </p>
@@ -373,11 +305,11 @@ Scrum management has a flexible hierarchy that consists of Dreams, Novels, Epics
         <ul>
            <li>Description: When logged in, all users have the ability to create projects, stories, and task lists to groups they are assigned to. </li>
            <li>Rationale: To create task, project, or story.</li>
-           <li>Dependency: FR1, FR3, FR5</li>
+           <li>Dependency: FR1, FR3</li>
         </ul>
     </blockquote>
 <p>
-       <b>ID:FR13</b>
+       <b>ID:FR8</b>
        <br>
        <em>Modify Points</em>
     </p>
@@ -385,11 +317,11 @@ Scrum management has a flexible hierarchy that consists of Dreams, Novels, Epics
         <ul>
            <li>Description: When logged in, the user has the ability to add or remove points from the projects, stories, and task lists they are assigned to. </li>
            <li>Rationale: In order for users/groups to be able to modify their tasks/projects.</li>
-           <li>Dependency: FR1, FR3, FR5</li>
+           <li>Dependency: FR1, FR3</li>
         </ul>
     </blockquote>
 <p>
-       <b>ID:FR14</b>
+       <b>ID:FR9</b>
        <br>
        <em>Ability to modify task card position</em>
     </p>
@@ -402,7 +334,7 @@ Scrum management has a flexible hierarchy that consists of Dreams, Novels, Epics
         </ul>
     </blockquote>
 <p>
-       <b>ID:FR9</b>
+       <b>ID:FR10</b>
        <br>
        <em>Guest Access</em>
     </p>
@@ -411,7 +343,7 @@ Scrum management has a flexible hierarchy that consists of Dreams, Novels, Epics
            <li>Description: Guests have the ability to see all existing projects, but do not have the ability to modify anything.
               </li>
            <li>Rationale: To have guests access the site.</li>
-           <li>Dependency: FR12</li>
+           <li>Dependency: </li>
         </ul>
     </blockquote>
   </details>            
@@ -440,27 +372,19 @@ Scrum management has a flexible hierarchy that consists of Dreams, Novels, Epics
 <li>Home Page</li>
 <ul>
 <li>Link - Home</li>
-<li>Link - Department/Team</li>
+
 <li>Link - Board</li>
-<li>Link - Settings</li>
+
 </ul>
 </ul>
 
-<ul>
-<li>Department/Team Page</li>
-<ul>
-<li>Create/Remove boards</li>
-<li>Add/Remove Users</li>
-<li>Add/remove Departments/Teams</li>
-</ul>
-</ul>
+
 
 
 <ul>
 <li>Board Page</li>
 <ul>
 <li>Add/Remove Cards</li>
-<li>Add/Remove Columns</li>
 <li>Add/Remove Users</li>
 </ul>
 </ul>
@@ -471,7 +395,7 @@ Scrum management has a flexible hierarchy that consists of Dreams, Novels, Epics
 <li>Account Settings</li>
 <li>Users</li>
 <li>Preferences</li>
-<li>Teams</li>
+
 </ul>
 </ul>
 </div>
@@ -487,9 +411,9 @@ Scrum management has a flexible hierarchy that consists of Dreams, Novels, Epics
 <ol type="1">
 <li>HTML5</li>
 <li>CSS</li>
-<li>Python</li>
 <li>JavaScript</li>
-<li>MySQL</li>
+<li>Vue.JS</li>
+<li>MongoDB</li>
 </ol>
 <br>
 
@@ -499,16 +423,13 @@ Scrum management has a flexible hierarchy that consists of Dreams, Novels, Epics
 <li>HTML5</li>
 <li>CSS</li>
 <li>JavaScript</li>
-<li>Python</li>
 </ul>
 </ul>
 
 <ul>
 <b><li>Back-End</li></b>
 <ul>
-<li>JavaScript</li>
-<li>Python</li>
-<li>MySQL</li>
+<li>MongoDB</li>
 <li>Node.Js</li>
 </ul>
 </ul>

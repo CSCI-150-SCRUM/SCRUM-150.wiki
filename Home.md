@@ -452,15 +452,14 @@ Scrum management has a flexible hierarchy that consists of Dreams, Novels, Epics
 <h3>Milestone 2:</h3>
    <p>
       <ul>
-        <li>CSS Sytle</li>
         <li>Framework for all pages</li>
-        <li>Further Functionality</li>
+        <li>Pages Linked</li>
       </ul>
     </p>
 <h3>Final Presentation:</h3>
    <p>
       <ul>
-         <li>Ability to create project, stories, tasks</li>
+         <li>Ability to create projects and tasks</li>
          <li>Drag-and-Drop functionality</li>
       </ul>
    </p>

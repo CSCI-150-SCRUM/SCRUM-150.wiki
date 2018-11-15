@@ -2,7 +2,6 @@
 <html lang="en">
 
 <head>
-<link rel="stylesheet" type="text/css" href="https://drive.google.com/file/d/1esLPXnCiuOOm82G95Y4t0tci_B7NFmpq/view?usp=sharing">
 <h1>ScrumBag</h1>
 </head><br/><br/>
 
@@ -371,7 +370,7 @@ Scrum management has a flexible hierarchy that consists of Dreams, Novels, Epics
 <ul>
 <li>Home Page</li>
 <ul>
-<li>Link - Home</li>
+<li>Link - Projects</li>
 
 <li>Link - Board</li>
 
@@ -384,20 +383,12 @@ Scrum management has a flexible hierarchy that consists of Dreams, Novels, Epics
 <ul>
 <li>Board Page</li>
 <ul>
-<li>Add/Remove Cards</li>
+<li>Add/Remove Tasks</li>
 <li>Add/Remove Users</li>
 </ul>
 </ul>
 
-<ul>
-<li>Settings Page</li>
-<ul>
-<li>Account Settings</li>
-<li>Users</li>
-<li>Preferences</li>
 
-</ul>
-</ul>
 </div>
 </details>
 
@@ -409,10 +400,8 @@ Scrum management has a flexible hierarchy that consists of Dreams, Novels, Epics
 <a id="Languages"><h2><b><li>Languages</li></h2></b></a>
 <div>
 <ol type="1">
-<li>HTML5</li>
-<li>CSS</li>
-<li>JavaScript</li>
-<li>Vue.JS</li>
+<li>Vue.js</li>
+<li>>Express</li>
 <li>MongoDB</li>
 </ol>
 <br>

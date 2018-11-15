@@ -401,7 +401,9 @@ Scrum management has a flexible hierarchy that consists of Dreams, Novels, Epics
 <div>
 <ol type="1">
 <li>Vue.js</li>
-<li>>Express</li>
+<li>HTML 5</li>
+<li>CSS</li>
+<li>Express</li>
 <li>MongoDB</li>
 </ol>
 <br>

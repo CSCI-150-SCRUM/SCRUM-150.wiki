@@ -466,7 +466,7 @@ Scrum management has a flexible hierarchy that consists of Dreams, Novels, Epics
 <img src="https://vectr.com/mnutter5/e10Axd5Z13.svg?width=640&height=640&select=c6bA26mF">
 <pre><b>Class Diagram</b></pre>
 <img src="https://cdn.discordapp.com/attachments/504410843773927464/511767007897845770/SCRUM_Project_Class_Diagram.png">
-<pre><b>Page Examples</b></pre>
+<pre><b>Page References</b></pre>
 <em>Add an employee</em>
 <br>
 <img src="https://cdn.vectr.com/kristenlabrie/aGx8wRgDC.png?maxwidth=400&maxheight=400&a22Pk8s77v">

@@ -489,8 +489,7 @@ Scrum management has a flexible hierarchy that consists of Dreams, Novels, Epics
 <br>
 </ol>
 
-<br>
-<p>Current State
+<pre><b>Current State</b></pre>
 <br>
 <img src="https://cdn.discordapp.com/attachments/489227896909594628/516797301717598208/Current_State__Website.svg">
 </p>
